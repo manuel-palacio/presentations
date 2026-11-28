@@ -20,6 +20,10 @@
     "vo2max": {
       "en": { "title": "VO₂ max and ageing · Train it back", "description": "An animated presentation on why VO₂ max declines with age, and a concrete interval-training week to counter it." },
       "es": { "title": "El VO₂ máx y la edad · Recupéralo entrenando", "description": "Una presentación animada sobre por qué el VO₂ máx cae con la edad y una semana concreta de entrenamiento por intervalos para contrarrestarlo." }
+    },
+    "opium-wars": {
+      "en": { "title": "The Opium Wars · Tea, silver and gunboats", "description": "An animated presentation about the Opium Wars (1839–1860): the Canton trade, Commissioner Lin, the Treaty of Nanking and the burning of the Summer Palace." },
+      "es": { "title": "Las guerras del opio · Té, plata y cañoneras", "description": "Una presentación animada sobre las guerras del opio (1839–1860): el comercio de Cantón, el comisario Lin, el Tratado de Nankín y el incendio del Palacio de Verano." }
     }
   }
 }

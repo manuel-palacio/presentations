@@ -19,6 +19,7 @@ have an `EN | ES` switch; the first language comes from `?lang=`, else the saved
 | [`velazquez/`](velazquez/) | Diego Velázquez, the painter of painters (1599–1660) | `/velazquez/` |
 | [`kundera/`](kundera/) | Milan Kundera, *The Unbearable Lightness of Being* (1984) | `/kundera/` |
 | [`vo2max/`](vo2max/) | Healthspan, *Why VO₂ max declines with age*, plus an interval-training plan (2026) | `/vo2max/` |
+| [`opium-wars/`](opium-wars/) | The Opium Wars, *Tea, silver and gunboats* (China, 1839–1860) | `/opium-wars/` |
 
 ## Deploying
 
