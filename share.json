@@ -24,6 +24,10 @@
     "opium-wars": {
       "en": { "title": "The Opium Wars · Tea, silver and gunboats", "description": "An animated presentation about the Opium Wars (1839–1860): the Canton trade, Commissioner Lin, the Treaty of Nanking and the burning of the Summer Palace." },
       "es": { "title": "Las guerras del opio · Té, plata y cañoneras", "description": "Una presentación animada sobre las guerras del opio (1839–1860): el comercio de Cantón, el comisario Lin, el Tratado de Nankín y el incendio del Palacio de Verano." }
+    },
+    "abduction": {
+      "en": { "title": "The Human Sanctuary · Javier G. Recuenco", "description": "An animated presentation on abduction, deciding with incomplete data, uncertainty and education in the age of AI, after ideas by Javier G. Recuenco." },
+      "es": { "title": "El santuario humano · Javier G. Recuenco", "description": "Una presentación animada sobre la abducción, decidir con datos incompletos, la incertidumbre y la educación en la era de la IA, a partir de ideas de Javier G. Recuenco." }
     }
   }
 }
