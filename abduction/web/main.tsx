@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Player, PlayerRef } from "@remotion/player";
 import { Presentation } from "../src/Presentation";
-import { FPS, Lang, META, MUSIC, SCENES, TOTAL_FRAMES, UI, sceneStarts, tr } from "../src/slides";
+import { FPS, Lang, META, MUSIC, SCENES, TOTAL_FRAMES, UI, VOICES, sceneStarts, tr } from "../src/slides";
 import { HomeLink, LangSwitch, chooseLang, initialLang, showLang } from "./lang";
 import "./style.css";
 
@@ -68,7 +68,7 @@ const App: React.FC = () => {
         <h2>{ui.source}</h2>
         <p className="credits-line">
           {ui.sourceText} <a href={META.source.url} hrefLang="es" target="_blank" rel="noreferrer">{META.source.title}</a>.{" "}
-          {ui.interpretation} {ui.studyPrefix} {META.study}. {ui.noVoice}
+          {ui.interpretation} {ui.studyPrefix} {META.study}. {ui.voice} ({VOICES[lang].name}).
         </p>
         <h2>{ui.music}</h2>
         <p className="credits-line">
