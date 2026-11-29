@@ -446,7 +446,8 @@ export const Outro: React.FC = () => {
       <Beat from={44} style={small}>
         {t.music}: {tr(MUSIC.title, lang)} · {MUSIC.composer} · {MUSIC.performer} · {tr(MUSIC.license, lang)}
       </Beat>
-      <Beat from={56} style={{ ...small, fontSize: 24, color: C.grey, marginTop: 50 }}>{t.made}</Beat>
+      <Beat from={50} style={small}>{t.voice}</Beat>
+      <Beat from={60} style={{ ...small, fontSize: 24, color: C.grey, marginTop: 50 }}>{t.made}</Beat>
     </AbsoluteFill>
   );
 };

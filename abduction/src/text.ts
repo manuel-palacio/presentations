@@ -53,7 +53,7 @@ const EN = {
   },
   outro: {
     basedOn: "Based on ideas by", where: "threads collected on Turrero", note: "An interpretation, not a text by the author",
-    music: "Music", made: "Made with Remotion · everything drawn in code",
+    music: "Music", voice: "Voice: Google Cloud Text-to-Speech", made: "Made with Remotion · everything drawn in code",
   },
 };
 
@@ -107,7 +107,7 @@ const ES: typeof EN = {
   },
   outro: {
     basedOn: "Basado en ideas de", where: "hilos recopilados en Turrero", note: "Una interpretación, no un texto del autor",
-    music: "Música", made: "Hecho con Remotion · todo dibujado en código",
+    music: "Música", voice: "Voz: Google Cloud Text-to-Speech", made: "Hecho con Remotion · todo dibujado en código",
   },
 };
 

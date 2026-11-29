@@ -8,7 +8,8 @@
   with him on 2026-11-29 and in his threads, collected at Turrero: https://turrero.vercel.app/
 - **Written:** 2026-11-29, from Manu's conversation with Claude about those ideas. There was no script in the Drive
   folder for this one.
-- **Runtime:** 5 min 30 s (330 s) · 1920×1080 · 30 fps · no voiceover, narration as subtitles.
+- **Runtime:** about 5 min, set by the narration · 1920×1080 · 30 fps · narrated by a synthetic voice (Google Cloud
+  Text-to-Speech, Chirp 3 HD "Charon", en-GB and es-ES), with subtitles; the Satie bed is lowered under the voice.
 
 ## The ideas attributed to Recuenco
 
@@ -40,17 +41,17 @@ the author"). The text paraphrases throughout; nothing from his threads is quote
 
 ## Scenes
 
-| # | id | Chapter | s | On screen |
+| # | id | Chapter | ≈ s | On screen |
 |---|---|---|---|---|
-| 1 | `intro` | Title | 12 | Title, "Ideas by Javier G. Recuenco", a dot field with one amber dot out of place (the motif) |
-| 2 | `shift` | The shift | 32 | "What has a precedent, machines do": Summarise, Analyse, Calculate, Find patterns, The standard answer, ticked as automated; then "What is left?" |
-| 3 | `reasoning` | Three inferences | 38 | Three cards: Deduction (rule → case), Induction (cases → rule), Abduction (surprise → hypothesis, highlighted) |
-| 4 | `theme1` | I · Abduction | 42 | Surprising fact → Hypothesis → Test; the odd dot in the field pulses red, a path to "H", test ring; then "Abductive processes: the future human sanctuary" |
-| 5 | `theme2` | II · Incomplete data | 48 | Complete data (full grid, deciding = calculating) vs incomplete data (grid with holes, deciding = betting); three steps; "Skin in the game" stamp |
-| 6 | `theme3` | III · Uncertainty | 46 | Stress vs chance of a shock, peaking near 50 %; Don't freeze / No false certainty / Don't decide out of anxiety; "Resilience to uncertainty" |
-| 7 | `theme4` | IV · The centre of the curve | 50 | "Designed for the centre" (the right answer, the closed syllabus, one-solution exams); bell curve, centre filled as "AI", tails lit as "human value"; "Value moves to the tails" |
-| 8 | `questions` | Open questions | 28 | Three cards: hypotheses need solid knowledge; not everyone lives in the tails; real abduction or sophisticated induction? |
-| 9 | `finale` | The leap | 24 | "I don't fully know" ↓ "We go this way, and I answer for it" · Still ours |
+| 1 | `intro` | Title | 14 | Title, "Ideas by Javier G. Recuenco", a dot field with one amber dot out of place (the motif) |
+| 2 | `shift` | The shift | 31 | "What has a precedent, machines do": Summarise, Analyse, Calculate, Find patterns, The standard answer, ticked as automated; then "What is left?" |
+| 3 | `reasoning` | Three inferences | 34 | Three cards: Deduction (rule → case), Induction (cases → rule), Abduction (surprise → hypothesis, highlighted) |
+| 4 | `theme1` | I · Abduction | 37 | Surprising fact → Hypothesis → Test; the odd dot in the field pulses red, a path to "H", test ring; then "Abductive processes: the future human sanctuary" |
+| 5 | `theme2` | II · Incomplete data | 50 | Complete data (full grid, deciding = calculating) vs incomplete data (grid with holes, deciding = betting); three steps; "Skin in the game" stamp |
+| 6 | `theme3` | III · Uncertainty | 45 | Stress vs chance of a shock, peaking near 50 %; Don't freeze / No false certainty / Don't decide out of anxiety; "Resilience to uncertainty" |
+| 7 | `theme4` | IV · The centre of the curve | 43 | "Designed for the centre" (the right answer, the closed syllabus, one-solution exams); bell curve, centre filled as "AI", tails lit as "human value"; "Value moves to the tails" |
+| 8 | `questions` | Open questions | 26 | Three cards: hypotheses need solid knowledge; not everyone lives in the tails; real abduction or sophisticated induction? |
+| 9 | `finale` | The leap | 19 | "I don't fully know" ↓ "We go this way, and I answer for it" · Still ours |
 | 10 | `outro` | Credits | 10 | Title, based on ideas by Javier G. Recuenco, interpretation note, music, made with Remotion |
 
 Sections I–IV open with a 3 s divider (numeral and title).

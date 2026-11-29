@@ -1,0 +1,530 @@
+[
+ {
+  "lang": "en",
+  "scene": "intro",
+  "i": 0,
+  "text": "When machines can calculate almost anything, what is left for us?"
+ },
+ {
+  "lang": "en",
+  "scene": "intro",
+  "i": 1,
+  "text": "Javier G."
+ },
+ {
+  "lang": "en",
+  "scene": "intro",
+  "i": 2,
+  "text": "Recuenco has an answer: abduction."
+ },
+ {
+  "lang": "en",
+  "scene": "shift",
+  "i": 0,
+  "text": "Artificial intelligence is extraordinary at anything with a precedent: summarising, analysing, calculating, finding patterns, producing a competent answer in seconds."
+ },
+ {
+  "lang": "en",
+  "scene": "shift",
+  "i": 1,
+  "text": "If a task can be specified and has an answer to compute, sooner or later a machine will do it better, faster and cheaper."
+ },
+ {
+  "lang": "en",
+  "scene": "shift",
+  "i": 2,
+  "text": "So the real question is not what AI can do."
+ },
+ {
+  "lang": "en",
+  "scene": "shift",
+  "i": 3,
+  "text": "It is what is left once it does it."
+ },
+ {
+  "lang": "en",
+  "scene": "reasoning",
+  "i": 0,
+  "text": "The philosopher Charles Sanders Peirce described three kinds of inference."
+ },
+ {
+  "lang": "en",
+  "scene": "reasoning",
+  "i": 1,
+  "text": "Deduction goes from the rule to the case: if A, then B; A, therefore B."
+ },
+ {
+  "lang": "en",
+  "scene": "reasoning",
+  "i": 2,
+  "text": "It is certain, but it adds nothing new."
+ },
+ {
+  "lang": "en",
+  "scene": "reasoning",
+  "i": 3,
+  "text": "Induction goes from many cases to the rule: it is how statistics and machine learning work."
+ },
+ {
+  "lang": "en",
+  "scene": "reasoning",
+  "i": 4,
+  "text": "And abduction starts from a surprising fact and proposes the most plausible explanation, before there is enough data to prove it."
+ },
+ {
+  "lang": "en",
+  "scene": "theme1",
+  "i": 0,
+  "text": "Abduction is what a detective does at a crime scene, or a doctor facing a case that fits no textbook."
+ },
+ {
+  "lang": "en",
+  "scene": "theme1",
+  "i": 1,
+  "text": "Something doesn't add up."
+ },
+ {
+  "lang": "en",
+  "scene": "theme1",
+  "i": 2,
+  "text": "There is no pattern to extract, because nobody has seen this before."
+ },
+ {
+  "lang": "en",
+  "scene": "theme1",
+  "i": 3,
+  "text": "You have to invent a hypothesis, bet on it and put it to the test."
+ },
+ {
+  "lang": "en",
+  "scene": "theme1",
+  "i": 4,
+  "text": "For Peirce it was the only kind of reasoning that brings genuinely new ideas into the world."
+ },
+ {
+  "lang": "en",
+  "scene": "theme1",
+  "i": 5,
+  "text": "That is why Recuenco sees abductive processes as the future human sanctuary."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 0,
+  "text": "In practice, abduction means deciding with incomplete data."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 1,
+  "text": "With complete data, deciding is almost arithmetic: optimise, deduce, pick the best option, and a machine does that better than anyone."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 2,
+  "text": "With incomplete data there is no correct answer to compute."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 3,
+  "text": "You fill the gaps with a hypothesis."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 4,
+  "text": "You decide before you are certain, because waiting for every data point is also a decision."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 5,
+  "text": "And you correct course as new signals arrive."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 6,
+  "text": "A model can estimate probabilities."
+ },
+ {
+  "lang": "en",
+  "scene": "theme2",
+  "i": 7,
+  "text": "Betting on one of them, and answering for it, is a human act: skin in the game."
+ },
+ {
+  "lang": "en",
+  "scene": "theme3",
+  "i": 0,
+  "text": "The catch is that the brain treats uncertainty as a threat."
+ },
+ {
+  "lang": "en",
+  "scene": "theme3",
+  "i": 1,
+  "text": "Not knowing what will happen raises cortisol, often more than knowing that something bad is coming."
+ },
+ {
+  "lang": "en",
+  "scene": "theme3",
+  "i": 2,
+  "text": "In one experiment, people were most stressed when the chance of an electric shock was close to fifty percent, not when it was certain."
+ },
+ {
+  "lang": "en",
+  "scene": "theme3",
+  "i": 3,
+  "text": "So, if human value lies in deciding without certainty, the key skill is to tolerate that state: not freezing, not grasping at false certainty, not deciding badly out of anxiety."
+ },
+ {
+  "lang": "en",
+  "scene": "theme3",
+  "i": 4,
+  "text": "Resilience to uncertainty becomes a professional skill."
+ },
+ {
+  "lang": "en",
+  "scene": "theme4",
+  "i": 0,
+  "text": "The education system was designed for the centre of the curve: to turn out standard profiles who carry out known procedures reliably."
+ },
+ {
+  "lang": "en",
+  "scene": "theme4",
+  "i": 1,
+  "text": "It rewards the right answer, the closed syllabus and the exam with a single solution."
+ },
+ {
+  "lang": "en",
+  "scene": "theme4",
+  "i": 2,
+  "text": "In other words, it trains the opposite of abduction: it removes uncertainty instead of teaching people to handle it."
+ },
+ {
+  "lang": "en",
+  "scene": "theme4",
+  "i": 3,
+  "text": "But AI is now the centre of the curve: the average, competent answer, instantly and almost for free."
+ },
+ {
+  "lang": "en",
+  "scene": "theme4",
+  "i": 4,
+  "text": "Educating people to be that means preparing them to compete with something that will always win."
+ },
+ {
+  "lang": "en",
+  "scene": "theme4",
+  "i": 5,
+  "text": "Value moves to the tails."
+ },
+ {
+  "lang": "en",
+  "scene": "questions",
+  "i": 0,
+  "text": "The thesis leaves questions worth arguing about."
+ },
+ {
+  "lang": "en",
+  "scene": "questions",
+  "i": 1,
+  "text": "To form good hypotheses you need solid knowledge, and that still takes centre-of-the-curve learning."
+ },
+ {
+  "lang": "en",
+  "scene": "questions",
+  "i": 2,
+  "text": "Not everyone will live in the tails."
+ },
+ {
+  "lang": "en",
+  "scene": "questions",
+  "i": 3,
+  "text": "And today's models already propose plausible hypotheses: is that real abduction, or very sophisticated induction imitating it?"
+ },
+ {
+  "lang": "en",
+  "scene": "finale",
+  "i": 0,
+  "text": "Machines can give us options and probabilities."
+ },
+ {
+  "lang": "en",
+  "scene": "finale",
+  "i": 1,
+  "text": "But the leap from “I don't fully know” to “we go this way, and I answer for it” is still ours."
+ },
+ {
+  "lang": "en",
+  "scene": "finale",
+  "i": 2,
+  "text": "Learning to make that leap calmly may be the most important thing we can teach."
+ },
+ {
+  "lang": "es",
+  "scene": "intro",
+  "i": 0,
+  "text": "Cuando las máquinas pueden calcular casi todo, ¿qué nos queda a nosotros?"
+ },
+ {
+  "lang": "es",
+  "scene": "intro",
+  "i": 1,
+  "text": "Javier G."
+ },
+ {
+  "lang": "es",
+  "scene": "intro",
+  "i": 2,
+  "text": "Recuenco tiene una respuesta: la abducción."
+ },
+ {
+  "lang": "es",
+  "scene": "shift",
+  "i": 0,
+  "text": "La inteligencia artificial es extraordinaria en todo lo que tiene precedentes: resumir, analizar, calcular, encontrar patrones, dar una respuesta competente en segundos."
+ },
+ {
+  "lang": "es",
+  "scene": "shift",
+  "i": 1,
+  "text": "Si una tarea se puede especificar y tiene una respuesta que calcular, tarde o temprano una máquina la hará mejor, más rápido y más barato."
+ },
+ {
+  "lang": "es",
+  "scene": "shift",
+  "i": 2,
+  "text": "Así que la verdadera pregunta no es qué puede hacer la IA."
+ },
+ {
+  "lang": "es",
+  "scene": "shift",
+  "i": 3,
+  "text": "Es qué queda cuando ya lo hace."
+ },
+ {
+  "lang": "es",
+  "scene": "reasoning",
+  "i": 0,
+  "text": "El filósofo Charles Sanders Peirce describió tres tipos de inferencia."
+ },
+ {
+  "lang": "es",
+  "scene": "reasoning",
+  "i": 1,
+  "text": "La deducción va de la regla al caso: si A, entonces B; se da A, luego B."
+ },
+ {
+  "lang": "es",
+  "scene": "reasoning",
+  "i": 2,
+  "text": "Es segura, pero no aporta nada nuevo."
+ },
+ {
+  "lang": "es",
+  "scene": "reasoning",
+  "i": 3,
+  "text": "La inducción va de muchos casos a la regla: así funcionan la estadística y el aprendizaje automático."
+ },
+ {
+  "lang": "es",
+  "scene": "reasoning",
+  "i": 4,
+  "text": "Y la abducción parte de un hecho sorprendente y propone la explicación más plausible, antes de que haya datos suficientes para demostrarla."
+ },
+ {
+  "lang": "es",
+  "scene": "theme1",
+  "i": 0,
+  "text": "La abducción es lo que hace un detective en la escena de un crimen, o un médico ante un caso que no sale en ningún manual."
+ },
+ {
+  "lang": "es",
+  "scene": "theme1",
+  "i": 1,
+  "text": "Algo no encaja."
+ },
+ {
+  "lang": "es",
+  "scene": "theme1",
+  "i": 2,
+  "text": "No hay patrón que extraer, porque nadie ha visto esto antes."
+ },
+ {
+  "lang": "es",
+  "scene": "theme1",
+  "i": 3,
+  "text": "Hay que inventar una hipótesis, apostar por ella y ponerla a prueba."
+ },
+ {
+  "lang": "es",
+  "scene": "theme1",
+  "i": 4,
+  "text": "Para Peirce era el único tipo de razonamiento que introduce ideas realmente nuevas en el mundo."
+ },
+ {
+  "lang": "es",
+  "scene": "theme1",
+  "i": 5,
+  "text": "Por eso Recuenco ve los procesos abductivos como el futuro santuario humano."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 0,
+  "text": "En la práctica, la abducción significa decidir con datos incompletos."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 1,
+  "text": "Con datos completos, decidir es casi aritmética: optimizar, deducir, elegir la mejor opción, y eso una máquina lo hace mejor que nadie."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 2,
+  "text": "Con datos incompletos no hay una respuesta correcta que calcular."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 3,
+  "text": "Llenas los huecos con una hipótesis."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 4,
+  "text": "Decides antes de tener certeza, porque esperar a tener todos los datos también es una decisión."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 5,
+  "text": "Y corriges el rumbo a medida que llegan señales nuevas."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 6,
+  "text": "Un modelo puede estimar probabilidades."
+ },
+ {
+  "lang": "es",
+  "scene": "theme2",
+  "i": 7,
+  "text": "Apostar por una de ellas, y responder por ella, es un acto humano: jugarse algo, el famoso skin in the game."
+ },
+ {
+  "lang": "es",
+  "scene": "theme3",
+  "i": 0,
+  "text": "El problema es que el cerebro trata la incertidumbre como una amenaza."
+ },
+ {
+  "lang": "es",
+  "scene": "theme3",
+  "i": 1,
+  "text": "No saber qué va a pasar eleva el cortisol, a menudo más que saber que viene algo malo."
+ },
+ {
+  "lang": "es",
+  "scene": "theme3",
+  "i": 2,
+  "text": "En un experimento, la gente se estresaba más cuando la probabilidad de recibir una descarga eléctrica rondaba el cincuenta por ciento, no cuando era segura."
+ },
+ {
+  "lang": "es",
+  "scene": "theme3",
+  "i": 3,
+  "text": "Así que, si el valor humano está en decidir sin certeza, la capacidad clave es tolerar ese estado: no bloquearse, no aferrarse a certezas falsas, no decidir mal por ansiedad."
+ },
+ {
+  "lang": "es",
+  "scene": "theme3",
+  "i": 4,
+  "text": "La resiliencia a la incertidumbre se convierte en una competencia profesional."
+ },
+ {
+  "lang": "es",
+  "scene": "theme4",
+  "i": 0,
+  "text": "El sistema educativo se diseñó para el centro de la curva: para producir perfiles estándar que ejecutan procedimientos conocidos de forma fiable."
+ },
+ {
+  "lang": "es",
+  "scene": "theme4",
+  "i": 1,
+  "text": "Premia la respuesta correcta, el temario cerrado y el examen con solución única."
+ },
+ {
+  "lang": "es",
+  "scene": "theme4",
+  "i": 2,
+  "text": "Es decir, entrena lo contrario de la abducción: elimina la incertidumbre en lugar de enseñar a gestionarla."
+ },
+ {
+  "lang": "es",
+  "scene": "theme4",
+  "i": 3,
+  "text": "Pero la IA es ahora el centro de la curva: la respuesta media y competente, al instante y casi gratis."
+ },
+ {
+  "lang": "es",
+  "scene": "theme4",
+  "i": 4,
+  "text": "Educar a la gente para ser eso es prepararla para competir con algo que siempre ganará."
+ },
+ {
+  "lang": "es",
+  "scene": "theme4",
+  "i": 5,
+  "text": "El valor se desplaza a las colas."
+ },
+ {
+  "lang": "es",
+  "scene": "questions",
+  "i": 0,
+  "text": "La tesis deja preguntas que merece la pena discutir."
+ },
+ {
+  "lang": "es",
+  "scene": "questions",
+  "i": 1,
+  "text": "Para formular buenas hipótesis hace falta conocimiento sólido, y eso sigue exigiendo aprendizaje del centro de la curva."
+ },
+ {
+  "lang": "es",
+  "scene": "questions",
+  "i": 2,
+  "text": "No todo el mundo vivirá en las colas."
+ },
+ {
+  "lang": "es",
+  "scene": "questions",
+  "i": 3,
+  "text": "Y los modelos actuales ya proponen hipótesis plausibles: ¿es abducción de verdad, o una inducción muy sofisticada que la imita?"
+ },
+ {
+  "lang": "es",
+  "scene": "finale",
+  "i": 0,
+  "text": "Las máquinas pueden darnos opciones y probabilidades."
+ },
+ {
+  "lang": "es",
+  "scene": "finale",
+  "i": 1,
+  "text": "Pero el salto de «no lo sé del todo» a «vamos por aquí, y respondo yo» sigue siendo nuestro."
+ },
+ {
+  "lang": "es",
+  "scene": "finale",
+  "i": 2,
+  "text": "Aprender a darlo con calma quizá sea lo más importante que podemos enseñar."
+ }
+]
