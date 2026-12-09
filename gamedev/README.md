@@ -17,8 +17,9 @@ Live at https://palace-presentations.fly.dev/gamedev/
   scanline, pixel bursts, a waveform, three music takes), all drawn in code; no product logos
 - `src/ui.tsx`: palette, fonts (Space Grotesk, Inter, JetBrains Mono, Silkscreen), subtitles, dividers, backdrop
 - `web/`: the page with the Remotion Player, chapter buttons, sources and the EN | ES switch
-- `public/audio/`: Kevin MacLeod, *Inner Light* (part I) and *Silver Blue Light* (part II), slow ambient pieces, both
-  CC BY 3.0 from Wikimedia Commons, re-encoded to AAC; part II plays louder to match part I's level
+- `public/audio/ambient.m4a`: the music, made for this presentation with ACE-Step 1.5 (run locally, MIT licence):
+  a slow ambient piano take, chosen by ear from six, cut before its fade-out and cross-faded end-into-start (6 s) so it
+  loops seamlessly under the whole video, normalised to -18 LUFS
 
 Prices and licences come from the official pages in December 2026 (listed in `SOURCES`); check them again when
 editing.

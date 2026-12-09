@@ -71,7 +71,7 @@ const App: React.FC = () => {
         <h2>{ui.music}</h2>
         {MUSIC.map((m) => (
           <p className="credits-line" key={m.src}>
-            <a href={m.page} target="_blank" rel="noreferrer">{m.title}</a> {ui.by} {m.composer} · {ui.licensed} {m.license}
+            {t(m.title)}, {t(m.composer)} (<a href={m.page} target="_blank" rel="noreferrer">ACE-Step 1.5</a>)
           </p>
         ))}
       </section>

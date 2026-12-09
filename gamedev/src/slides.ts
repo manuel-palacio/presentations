@@ -70,15 +70,12 @@ export const SOURCES: { name: string; url: string }[] = [
   { name: "Suno", url: "https://suno.com/" },
 ];
 
-/** Part I runs on the first track, part II on the second; they cross-fade at the part II divider. */
+/** Made for this presentation with ACE-Step 1.5 (local, MIT licence): an ambient piano take, looped seamlessly. */
 export const MUSIC = [
   {
-    src: "audio/inner-light.m4a", title: "Inner Light", composer: "Kevin MacLeod (incompetech.com)", license: "CC BY 3.0",
-    page: "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Inner_Light.ogg",
-  },
-  {
-    src: "audio/silver-blue-light.m4a", title: "Silver Blue Light", composer: "Kevin MacLeod (incompetech.com)", license: "CC BY 3.0",
-    page: "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Silver_Blue_Light.ogg",
+    src: "audio/ambient.m4a", title: { en: "Ambient piano", es: "Piano ambiental" },
+    composer: { en: "made for this presentation with ACE-Step 1.5", es: "hecha para esta presentación con ACE-Step 1.5" },
+    page: "https://github.com/ACE-Music/ACE-Step-1.5",
   },
 ];
 
@@ -89,8 +86,6 @@ const UI_EN = {
   sourcesLead: "Prices, licences and features from the official pages, checked in December 2026; they change, so check again before you pay.",
   noVoice: "There is no voiceover: the narration runs as subtitles.",
   music: "Music",
-  by: "by",
-  licensed: "licensed under",
   footer: "Made with Remotion. Every diagram and illustration is drawn in code; no product logos are used.",
 };
 
@@ -102,8 +97,6 @@ export const UI: L<typeof UI_EN> = {
     sourcesLead: "Precios, licencias y funciones de las páginas oficiales, consultadas en diciembre de 2026; cambian, así que compruébalas de nuevo antes de pagar.",
     noVoice: "No hay voz en off: la narración aparece como subtítulos.",
     music: "Música",
-    by: "de",
-    licensed: "con licencia",
     footer: "Hecho con Remotion. Todos los diagramas e ilustraciones están dibujados en código; no se usan logotipos de productos.",
   },
 };

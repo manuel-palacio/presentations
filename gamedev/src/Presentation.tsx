@@ -49,11 +49,9 @@ const LivingBackdrop: React.FC = () => {
 const STARTS = sceneStarts();
 const PART2 = STARTS[SCENES.findIndex((s) => s.id === "pipeline")];
 const OUTRO = STARTS[SCENES.findIndex((s) => s.id === "outro")];
-const XFADE = 2 * FPS;
 
-/** Part I on the first track, part II on the second: they cross-fade over the part II divider; the end fades out. */
-const firstVolume = (frame: number) => interpolate(frame, [0, FPS, PART2 - 10, PART2 - 10 + XFADE], [0, 0.36, 0.36, 0], clamp);
-const secondVolume = (frame: number) => interpolate(frame, [0, XFADE, OUTRO - PART2, TOTAL_FRAMES - PART2], [0, 0.7, 0.7, 0], clamp);
+/** One looping ambient track under everything: it fades in over the first seconds and out over the credits. */
+const musicVolume = (frame: number) => interpolate(frame, [0, 2 * FPS, OUTRO, TOTAL_FRAMES], [0, 0.5, 0.5, 0], clamp);
 
 const Divider: React.FC<{ scene: Scene }> = ({ scene }) => {
   const t = useText();
@@ -67,12 +65,7 @@ export const Presentation: React.FC<PresentationProps> = ({ lang = "en" }) => (
   <LangContext.Provider value={lang}>
     <AbsoluteFill style={{ backgroundColor: C.bg }}>
       <LivingBackdrop />
-      <Sequence durationInFrames={PART2 + XFADE} name="music I">
-        <Audio loop src={staticFile(MUSIC[0].src)} volume={firstVolume} />
-      </Sequence>
-      <Sequence from={PART2 - 10} name="music II">
-        <Audio loop src={staticFile(MUSIC[1].src)} volume={secondVolume} />
-      </Sequence>
+      <Audio loop src={staticFile(MUSIC[0].src)} volume={musicVolume} />
       {SCENES.map((scene, i) => (
         <Sequence key={scene.id} from={STARTS[i]} durationInFrames={sceneFrames(scene)} name={scene.id}>
           {scene.divider ? (

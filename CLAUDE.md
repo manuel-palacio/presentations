@@ -28,7 +28,8 @@ is the authority on content: use its text, do not invent facts. Keep a copy as `
 - Page headers show the title and tagline only: never the duration ("a 6 min 50 s presentation"), in any language.
 - No voiceover: narration is shown as timed subtitles (exception: `abduction/` is narrated by a synthetic voice at
   Manu's request, see its README). Music is public domain or CC from Wikimedia Commons, verified on
-  its file page and credited in `MUSIC` and on the page.
+  its file page and credited in `MUSIC` and on the page, or made for the presentation with ACE-Step 1.5 (local,
+  MIT; see `gamedev/`), chosen by Manu by ear and credited as such.
 - No video download: `npm run build` publishes the web player, assets and both posters only; the MP4 stays in `out/`.
 - Each web page sets `window.remotion_staticBase` from its own folder so assets load under `/<folder>/`.
 - Deploy from the repo root: `./build-site.sh && fly deploy --ha=false --remote-only`, then check the live pages.

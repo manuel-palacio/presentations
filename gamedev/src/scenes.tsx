@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, random, useCurrentFrame } from "remotion";
 import { C, Heading, Pop, Reveal, clamp, display, mono, pixel, ramp, sans, useAt, useLang, useSpring, useText } from "./ui";
-import { MUSIC } from "./slides";
+import { MUSIC, tr } from "./slides";
 import type { Profile } from "./text";
 
 const W = 1920;
@@ -849,6 +849,7 @@ export const Finale: React.FC = () => {
 
 export const Outro: React.FC = () => {
   const frame = useCurrentFrame();
+  const lang = useLang();
   const t = useText().outro;
   const line = (label: string, text: string, i: number) => {
     const p = interpolate(frame, [24 + i * 8, 44 + i * 8], [0, 1], { ...clamp, easing: out3 });
@@ -864,7 +865,7 @@ export const Outro: React.FC = () => {
       <div style={{ fontFamily: pixel, fontSize: 34, color: C.engine, letterSpacing: 6, opacity: s, marginBottom: 20 }}>GAME OVER · CONTINUE?</div>
       <div style={{ fontFamily: display, fontSize: 100, fontWeight: 700, color: C.text, marginBottom: 30, letterSpacing: -2 }}><Reveal text={t.title} delay={4} stagger={5} /></div>
       {line(t.sources, t.sourcesText, 0)}
-      {line(t.music, MUSIC.map((m) => `“${m.title}”`).join(" · ") + ` — ${MUSIC[0].composer}, ${MUSIC[0].license}`, 1)}
+      {line(t.music, `${tr(MUSIC[0].title, lang)}, ${tr(MUSIC[0].composer, lang)}`, 1)}
       <div style={T({ fontSize: 24, color: C.faint, marginTop: 44, opacity: ramp(frame, 60, 80) })}>{t.made}</div>
     </AbsoluteFill>
   );
