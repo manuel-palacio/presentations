@@ -463,12 +463,12 @@ const ProfileScene: React.FC<{ id: ProfileKey; emblem: (f: number, c: string) =>
         </div>
         {emblem(frame, c)}
       </div>
-      <div style={{ position: "absolute", left: 980, top: 150, width: 840 }}>
+      <div style={{ position: "absolute", left: 980, top: p.good ? 110 : 150, width: 840 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 16, opacity: ramp(frame, 4, 20) }}>
           <div style={{ width: 48 * ramp(frame, 0, 20), height: 4, background: c, boxShadow: `0 0 14px ${c}` }} />
           <div style={T({ fontSize: 23, letterSpacing: 5, textTransform: "uppercase", fontWeight: 600, color: c })}>{p.eyebrow}</div>
         </div>
-        <div style={{ fontFamily: display, fontSize: 124, fontWeight: 700, letterSpacing: -3, lineHeight: 1.08, color: C.text, textShadow: `0 0 50px ${c}55` }}>
+        <div style={{ fontFamily: display, fontSize: p.good ? 108 : 124, fontWeight: 700, letterSpacing: -3, lineHeight: 1.08, color: C.text, textShadow: `0 0 50px ${c}55` }}>
           <Reveal text={p.name} delay={6} stagger={5} />
         </div>
         <div style={T({ fontSize: 35, color: C.dim, opacity: ramp(frame, 18, 34), marginTop: 2 })}>{p.line}</div>
@@ -481,20 +481,34 @@ const ProfileScene: React.FC<{ id: ProfileKey; emblem: (f: number, c: string) =>
             );
           })}
         </div>
-        <div style={{ marginTop: 30, display: "flex", flexDirection: "column", gap: 18 }}>
+        {p.good ? (() => {
+          const from = at(id, p.good.cue);
+          const q = interpolate(frame, [from, from + 18], [0, 1], { ...clamp, easing: out3 });
+          return (
+            <div style={{ marginTop: 24, padding: "14px 22px", borderRadius: 16, background: `${c}18`, borderLeft: `5px solid ${c}`,
+              opacity: q, transform: `translateY(${(1 - q) * 16}px)` }}>
+              <div style={{ display: "flex", alignItems: "baseline", gap: 16 }}>
+                <span style={{ fontFamily: pixel, fontSize: 19, color: c, textTransform: "uppercase", flex: "none" }}>{text.goodFor}</span>
+                <span style={T({ fontSize: 29, fontWeight: 600, lineHeight: 1.25 })}>{p.good.text}</span>
+              </div>
+              {p.good.examples ? <div style={T({ fontSize: 23, color: C.dim, marginTop: 6, fontStyle: "italic" })}>{text.eg} {p.good.examples}</div> : null}
+            </div>
+          );
+        })() : null}
+        <div style={{ marginTop: p.good ? 22 : 30, display: "flex", flexDirection: "column", gap: p.good ? 12 : 18 }}>
           {p.rows.map((row) => {
             const from = at(id, row.cue);
             const q = interpolate(frame, [from, from + 16], [0, 1], { ...clamp, easing: out3 });
             return (
               <div key={row.text} style={{ display: "flex", gap: 18, alignItems: "flex-start", opacity: q, transform: `translateX(${(1 - q) * 30}px)` }}>
                 <RowIcon kind={row.kind} />
-                <div style={T({ fontSize: 33, lineHeight: 1.3, fontWeight: 500 })}>{row.text}</div>
+                <div style={T({ fontSize: p.good ? 30 : 33, lineHeight: 1.28, fontWeight: 500 })}>{row.text}</div>
               </div>
             );
           })}
         </div>
         {p.games ? (
-          <Pop from={at(id, p.games.cue)} style={{ marginTop: 30, display: "inline-flex", alignItems: "center", gap: 18, padding: "12px 24px",
+          <Pop from={at(id, p.games.cue)} style={{ marginTop: p.good ? 20 : 30, display: "inline-flex", alignItems: "center", gap: 18, padding: "12px 24px",
             borderRadius: 14, border: `1.5px dashed ${c}`, transformOrigin: "left center" }}>
             <span style={{ fontFamily: pixel, fontSize: 20, color: c, textTransform: "uppercase" }}>{p.games.label}</span>
             <span style={T({ fontSize: 30, fontWeight: 600 })}>{p.games.text}</span>
@@ -531,7 +545,7 @@ export const AceStep: React.FC = () => {
 
 // ---- Shorter mentions: a grid of cards, each appearing when the narration names it ---------------------------
 
-type GridCard = { name: string; tag: string; line: string; cue: string };
+type GridCard = { name: string; tag: string; line: string; cue: string; good?: string };
 
 const GridScene: React.FC<{ id: "moreengines" | "moretools"; cols: number; color: string }> = ({ id, cols, color }) => {
   const frame = useCurrentFrame();
@@ -540,7 +554,7 @@ const GridScene: React.FC<{ id: "moreengines" | "moretools"; cols: number; color
   const gap = 30;
   const width = (1680 - gap * (cols - 1)) / cols;
   const rows = Math.ceil(t.cards.length / cols);
-  const height = rows > 1 ? 270 : 320;
+  const height = t.cards.some((c) => c.good) ? 300 : rows > 1 ? 270 : 320;
   return (
     <AbsoluteFill>
       <Heading eyebrow={t.eyebrow} title={t.title} color={color} />
@@ -549,7 +563,7 @@ const GridScene: React.FC<{ id: "moreengines" | "moretools"; cols: number; color
         const q = interpolate(frame, [from, from + 16], [0, 1], { ...clamp, easing: (x) => 1 - (1 - x) ** 4 });
         const col = accentOf(card.name);
         return (
-          <div key={card.name} style={{ position: "absolute", left: 120 + (i % cols) * (width + gap), top: 270 + Math.floor(i / cols) * (height + gap),
+          <div key={card.name} style={{ position: "absolute", left: 120 + (i % cols) * (width + gap), top: (t.cards.some((c) => c.good) ? 240 : 270) + Math.floor(i / cols) * (height + gap),
             width, height, borderRadius: 22, padding: "26px 30px", background: "rgba(22,19,46,0.88)", border: `1.5px solid ${col}66`,
             boxShadow: `0 0 ${40 * q}px ${col}22`, opacity: q, transform: `translateY(${(1 - q) * 40}px) scale(${0.94 + 0.06 * q})` }}>
             <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
@@ -557,7 +571,8 @@ const GridScene: React.FC<{ id: "moreengines" | "moretools"; cols: number; color
               <div style={{ fontFamily: display, fontSize: cols > 3 ? 33 : 46, fontWeight: 700, color: C.text, whiteSpace: "nowrap" }}>{card.name}</div>
             </div>
             <div style={T({ fontSize: 20, letterSpacing: 3, textTransform: "uppercase", fontWeight: 600, color: col, marginTop: 14 })}>{card.tag}</div>
-            <div style={T({ fontSize: cols > 3 ? 26 : 29, color: C.dim, marginTop: 12, lineHeight: 1.32 })}>{card.line}</div>
+            <div style={T({ fontSize: cols > 3 ? 26 : 27, color: C.dim, marginTop: 12, lineHeight: 1.3 })}>{card.line}</div>
+            {card.good ? <div style={T({ fontSize: 25, color: C.text, fontWeight: 600, marginTop: 10, lineHeight: 1.28 })}>{card.good}</div> : null}
           </div>
         );
       })}

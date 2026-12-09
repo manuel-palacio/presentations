@@ -8,11 +8,15 @@ export type Row = { kind: "use" | "skip" | "how"; text: string; cue: string };
 /** An engine or tool: name, facts as chips, the rows, and where it was used here. */
 export type Profile = {
   eyebrow: string; name: string; line: string; chips: string[]; rows: Row[]; games?: { label: string; text: string; cue: string };
+  /** The kinds of game it suits, and well-known games made with it (only where that is documented). */
+  good?: { text: string; examples?: string; cue: string };
 };
 
 const EN = {
   part: "Part",
   usedIn: "Used in",
+  goodFor: "Good for",
+  eg: "e.g.",
   intro: { title: "Engines and tools", subtitle: "Which engine, which tool, and when" },
   questions: {
     eyebrow: "Before choosing", title: "Three questions",
@@ -31,6 +35,7 @@ const EN = {
   },
   phaser: {
     eyebrow: "2D · browser", name: "Phaser", line: "A complete 2D game framework", chips: ["2D", "Web", "MIT · free", "TypeScript"],
+    good: { text: "Arcade, puzzle, platform and casual games", examples: "Vampire Survivors (first versions)", cue: "Think arcade" },
     rows: [
       { kind: "use", text: "Arcade and mobile web games", cue: "Use it for" },
       { kind: "skip", text: "Anything in 3D", cue: "Don't use" },
@@ -39,6 +44,7 @@ const EN = {
   } as Profile,
   pixi: {
     eyebrow: "2D · browser", name: "PixiJS", line: "Only a renderer, and a very fast one", chips: ["2D", "Web", "MIT · free", "TypeScript"],
+    good: { text: "Puzzles, card games, interactive pages", cue: "Think puzzles" },
     rows: [
       { kind: "use", text: "Visual games with simple rules", cue: "Choose it when" },
       { kind: "skip", text: "Physics, scenes and sound: yours to build", cue: "Physics, scenes" },
@@ -47,6 +53,7 @@ const EN = {
   } as Profile,
   three: {
     eyebrow: "3D · browser", name: "three.js", line: "3D in a web page, with WebGL", chips: ["3D", "Web", "MIT · free", "JavaScript"],
+    good: { text: "3D puzzles, driving toys, isometric adventures, web experiences", cue: "Think 3D" },
     rows: [
       { kind: "skip", text: "No editor: scenes, animation and UI in code", cue: "no editor" },
       { kind: "use", text: "Small or unusual 3D games", cue: "Good for" },
@@ -55,6 +62,7 @@ const EN = {
   } as Profile,
   godot: {
     eyebrow: "2D + 3D · web and native", name: "Godot", line: "Free, open source, with an editor", chips: ["2D + 3D", "Web · native", "MIT · free", "GDScript"],
+    good: { text: "2D platformers, roguelikes, top-down RPGs, mid-sized 3D", examples: "Brotato · Dome Keeper · Cassette Beasts", cue: "Think 2D" },
     rows: [
       { kind: "skip", text: "Web: Compatibility renderer, no real-time GI", cue: "Compatibility renderer" },
       { kind: "skip", text: "C# does not export to the web", cue: "C# does not" },
@@ -64,6 +72,7 @@ const EN = {
   } as Profile,
   unity: {
     eyebrow: "2D + 3D · native", name: "Unity", line: "The workhorse of mobile and indie", chips: ["2D + 3D", "Phones · consoles", "Free < $200k / year", "C#"],
+    good: { text: "Mobile, 2D and 3D indies, virtual reality", examples: "Hollow Knight · Cuphead · Among Us", cue: "Think mobile" },
     rows: [
       { kind: "how", text: "A huge asset store", cue: "a huge asset" },
       { kind: "skip", text: "Heavy web builds", cue: "web builds" },
@@ -72,6 +81,7 @@ const EN = {
   } as Profile,
   unreal: {
     eyebrow: "3D · native", name: "Unreal", line: "The highest visual ceiling", chips: ["3D", "PC · consoles", "5 % over $1M", "C++ · Blueprints"],
+    good: { text: "Shooters, open worlds, cinematic action", examples: "Fortnite · Black Myth: Wukong", cue: "Think shooters" },
     rows: [
       { kind: "how", text: "Real-time lighting, photoreal worlds", cue: "real-time lighting" },
       { kind: "skip", text: "No browser export", cue: "no browser export" },
@@ -81,12 +91,12 @@ const EN = {
   moreengines: {
     eyebrow: "Also worth knowing", title: "Six more engines",
     cards: [
-      { name: "GameMaker", tag: "2D · desktop, mobile, console", line: "Polished 2D; free non-commercial, one payment to sell", cue: "GameMaker" },
-      { name: "Defold", tag: "2D · web and mobile", line: "Free, Lua, tiny builds", cue: "Defold" },
-      { name: "Construct", tag: "2D · editor in the browser", line: "Games without code, on a subscription", cue: "Construct" },
-      { name: "Babylon.js", tag: "3D · web", line: "Physics, inspector and tools built in", cue: "Babylon.js" },
-      { name: "PlayCanvas", tag: "3D · web", line: "A shared online editor; the engine is MIT", cue: "PlayCanvas" },
-      { name: "Bevy", tag: "2D + 3D · Rust", line: "Code only, no finished editor, pre-1.0", cue: "Bevy" },
+      { name: "GameMaker", tag: "2D · desktop, mobile, console", line: "Polished 2D; free non-commercial, one payment to sell", cue: "GameMaker", good: "Good for 2D pixel indies, platformers · e.g. Undertale, Pizza Tower" },
+      { name: "Defold", tag: "2D · web and mobile", line: "Free, Lua, tiny builds", cue: "Defold", good: "Good for casual mobile and web games" },
+      { name: "Construct", tag: "2D · editor in the browser", line: "Games without code, on a subscription", cue: "Construct", good: "Good for game jams, hyper-casual, teaching" },
+      { name: "Babylon.js", tag: "3D · web", line: "Physics, inspector and tools built in", cue: "Babylon.js", good: "Good for 3D web games, product viewers" },
+      { name: "PlayCanvas", tag: "3D · web", line: "A shared online editor; the engine is MIT", cue: "PlayCanvas", good: "Good for 3D web games, playable ads" },
+      { name: "Bevy", tag: "2D + 3D · Rust", line: "Code only, no finished editor, pre-1.0", cue: "Bevy", good: "Good for simulations, systems-heavy games" },
     ],
   },
   moretools: {
@@ -192,6 +202,8 @@ const EN = {
 const ES: typeof EN = {
   part: "Parte",
   usedIn: "Usado en",
+  goodFor: "Ideal para",
+  eg: "p. ej.",
   intro: { title: "Motores y herramientas", subtitle: "Qué motor, qué herramienta y cuándo" },
   questions: {
     eyebrow: "Antes de elegir", title: "Tres preguntas",
@@ -210,6 +222,7 @@ const ES: typeof EN = {
   },
   phaser: {
     eyebrow: "2D · navegador", name: "Phaser", line: "Un framework completo de juegos 2D", chips: ["2D", "Web", "MIT · gratis", "TypeScript"],
+    good: { text: "Arcades, puzles, plataformas y juegos casuales", examples: "Vampire Survivors (primeras versiones)", cue: "Piensa en arcades" },
     rows: [
       { kind: "use", text: "Arcades y juegos web para móvil", cue: "Úsalo para" },
       { kind: "skip", text: "Cualquier cosa en 3D", cue: "No lo uses" },
@@ -218,6 +231,7 @@ const ES: typeof EN = {
   },
   pixi: {
     eyebrow: "2D · navegador", name: "PixiJS", line: "Solo un renderizador, y muy rápido", chips: ["2D", "Web", "MIT · gratis", "TypeScript"],
+    good: { text: "Puzles, juegos de cartas, páginas interactivas", cue: "Piensa en puzles," },
     rows: [
       { kind: "use", text: "Juegos visuales de reglas sencillas", cue: "Elígelo cuando" },
       { kind: "skip", text: "Física, escenas y sonido: te tocan a ti", cue: "La física" },
@@ -226,6 +240,7 @@ const ES: typeof EN = {
   },
   three: {
     eyebrow: "3D · navegador", name: "three.js", line: "3D en una página web, con WebGL", chips: ["3D", "Web", "MIT · gratis", "JavaScript"],
+    good: { text: "Puzles 3D, juguetes de conducción, aventuras isométricas, experiencias web", cue: "Piensa en puzles 3D" },
     rows: [
       { kind: "skip", text: "Sin editor: escenas, animación e interfaz en código", cue: "no tiene editor" },
       { kind: "use", text: "Juegos 3D pequeños o poco habituales", cue: "Va bien" },
@@ -234,6 +249,7 @@ const ES: typeof EN = {
   },
   godot: {
     eyebrow: "2D + 3D · web y nativo", name: "Godot", line: "Libre, de código abierto, con editor", chips: ["2D + 3D", "Web · nativo", "MIT · gratis", "GDScript"],
+    good: { text: "Plataformas 2D, roguelikes, RPG cenitales, 3D de tamaño medio", examples: "Brotato · Dome Keeper · Cassette Beasts", cue: "Piensa en plataformas" },
     rows: [
       { kind: "skip", text: "Web: renderizador Compatibility, sin GI en tiempo real", cue: "renderizador Compatibility" },
       { kind: "skip", text: "C# no se exporta a la web", cue: "C# no se" },
@@ -243,6 +259,7 @@ const ES: typeof EN = {
   },
   unity: {
     eyebrow: "2D + 3D · nativo", name: "Unity", line: "El caballo de batalla del móvil y el indie", chips: ["2D + 3D", "Móviles · consolas", "Gratis < 200 000 $ / año", "C#"],
+    good: { text: "Móvil, indies 2D y 3D, realidad virtual", examples: "Hollow Knight · Cuphead · Among Us", cue: "Piensa en juegos de móvil" },
     rows: [
       { kind: "how", text: "Una tienda de recursos enorme", cue: "una tienda de recursos" },
       { kind: "skip", text: "Versiones web pesadas", cue: "versiones web" },
@@ -251,6 +268,7 @@ const ES: typeof EN = {
   },
   unreal: {
     eyebrow: "3D · nativo", name: "Unreal", line: "El techo visual más alto", chips: ["3D", "PC · consolas", "5 % a partir de 1 M$", "C++ · Blueprints"],
+    good: { text: "Shooters, mundos abiertos, acción cinematográfica", examples: "Fortnite · Black Myth: Wukong", cue: "Piensa en shooters" },
     rows: [
       { kind: "how", text: "Iluminación en tiempo real, mundos fotorrealistas", cue: "iluminación en tiempo real" },
       { kind: "skip", text: "No exporta al navegador", cue: "no exporta" },
@@ -260,12 +278,12 @@ const ES: typeof EN = {
   moreengines: {
     eyebrow: "También conviene conocer", title: "Seis motores más",
     cards: [
-      { name: "GameMaker", tag: "2D · escritorio, móvil, consola", line: "2D pulido; gratis sin fines comerciales, un pago para vender", cue: "GameMaker" },
-      { name: "Defold", tag: "2D · web y móvil", line: "Gratis, Lua, compilaciones diminutas", cue: "Defold" },
-      { name: "Construct", tag: "2D · editor en el navegador", line: "Juegos sin programar, por suscripción", cue: "Construct" },
-      { name: "Babylon.js", tag: "3D · web", line: "Física, inspector y herramientas incluidas", cue: "Babylon.js" },
-      { name: "PlayCanvas", tag: "3D · web", line: "Un editor en línea compartido; el motor es MIT", cue: "PlayCanvas" },
-      { name: "Bevy", tag: "2D + 3D · Rust", line: "Solo código, sin editor terminado, antes de la 1.0", cue: "Bevy" },
+      { name: "GameMaker", tag: "2D · escritorio, móvil, consola", line: "2D pulido; gratis sin fines comerciales, un pago para vender", cue: "GameMaker", good: "Para indies 2D pixel art, plataformas · p. ej. Undertale, Pizza Tower" },
+      { name: "Defold", tag: "2D · web y móvil", line: "Gratis, Lua, compilaciones diminutas", cue: "Defold", good: "Para juegos casuales de móvil y web" },
+      { name: "Construct", tag: "2D · editor en el navegador", line: "Juegos sin programar, por suscripción", cue: "Construct", good: "Para game jams, hipercasuales, enseñanza" },
+      { name: "Babylon.js", tag: "3D · web", line: "Física, inspector y herramientas incluidas", cue: "Babylon.js", good: "Para juegos 3D web, visores de productos" },
+      { name: "PlayCanvas", tag: "3D · web", line: "Un editor en línea compartido; el motor es MIT", cue: "PlayCanvas", good: "Para juegos 3D web, anuncios jugables" },
+      { name: "Bevy", tag: "2D + 3D · Rust", line: "Solo código, sin editor terminado, antes de la 1.0", cue: "Bevy", good: "Para simulaciones, juegos con muchos sistemas" },
     ],
   },
   moretools: {

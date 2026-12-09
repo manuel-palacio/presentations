@@ -136,45 +136,45 @@ export const SCENES: Scene[] = [
     },
   },
   {
-    id: "phaser", chapter: { en: "Phaser", es: "Phaser" }, seconds: 22,
+    id: "phaser", chapter: { en: "Phaser", es: "Phaser" }, seconds: 26,
     narration: {
-      en: "Phaser is a complete 2D game framework for the browser: scenes, sprites, physics, input, sound and tweens, written in TypeScript. Use it for arcade and mobile web games, like Brickstorm and Emmet. Don't use it for 3D.",
-      es: "Phaser es un framework completo de juegos 2D para el navegador: escenas, sprites, física, controles, sonido y animaciones, escrito en TypeScript. Úsalo para juegos arcade y juegos web para móvil, como Brickstorm y Emmet. No lo uses para 3D.",
+      en: "Phaser is a complete 2D game framework for the browser: scenes, sprites, physics, input, sound and tweens, written in TypeScript. Think arcade, puzzle, platform and casual games. Use it for arcade and mobile web games, like Brickstorm and Emmet. Don't use it for 3D.",
+      es: "Phaser es un framework completo de juegos 2D para el navegador: escenas, sprites, física, controles, sonido y animaciones, escrito en TypeScript. Piensa en arcades, puzles, plataformas y juegos casuales. Úsalo para juegos arcade y juegos web para móvil, como Brickstorm y Emmet. No lo uses para 3D.",
     },
   },
   {
-    id: "pixi", chapter: { en: "PixiJS", es: "PixiJS" }, seconds: 22,
+    id: "pixi", chapter: { en: "PixiJS", es: "PixiJS" }, seconds: 26,
     narration: {
-      en: "PixiJS is only a renderer: very fast 2D drawing, with filters like bloom, and nothing else. Choose it when the game is mostly visual and its rules are simple, as in Deflektor. Physics, scenes and sound are up to you.",
-      es: "PixiJS es solo un renderizador: dibujo 2D muy rápido, con filtros como el bloom, y nada más. Elígelo cuando el juego es sobre todo visual y sus reglas son sencillas, como en Deflektor. La física, las escenas y el sonido corren de tu cuenta.",
+      en: "PixiJS is only a renderer: very fast 2D drawing, with filters like bloom, and nothing else. Think puzzles, card games and lively interactive pages. Choose it when the game is mostly visual and its rules are simple, as in Deflektor. Physics, scenes and sound are up to you.",
+      es: "PixiJS es solo un renderizador: dibujo 2D muy rápido, con filtros como el bloom, y nada más. Piensa en puzles, juegos de cartas y páginas interactivas llenas de vida. Elígelo cuando el juego es sobre todo visual y sus reglas son sencillas, como en Deflektor. La física, las escenas y el sonido corren de tu cuenta.",
     },
   },
   {
-    id: "three", chapter: { en: "three.js", es: "three.js" }, seconds: 23,
+    id: "three", chapter: { en: "three.js", es: "three.js" }, seconds: 27,
     narration: {
-      en: "Three.js draws 3D in a web page with WebGL. It is light and flexible, but it has no editor: scenes, animation and interface are code you write yourself. Good for a small or unusual 3D game, like Knight Lore's isometric rooms.",
-      es: "Three.js dibuja 3D en una página web con WebGL. Es ligero y flexible, pero no tiene editor: las escenas, la animación y la interfaz son código que escribes tú. Va bien para un juego 3D pequeño o poco habitual, como las salas isométricas de Knight Lore.",
+      en: "Three.js draws 3D in a web page with WebGL. Think 3D puzzles, driving toys, isometric adventures and web experiences. It is light and flexible, but it has no editor: scenes, animation and interface are code you write yourself. Good for a small or unusual 3D game, like Knight Lore's isometric rooms.",
+      es: "Three.js dibuja 3D en una página web con WebGL. Piensa en puzles 3D, juguetes de conducción, aventuras isométricas y experiencias web. Es ligero y flexible, pero no tiene editor: las escenas, la animación y la interfaz son código que escribes tú. Va bien para un juego 3D pequeño o poco habitual, como las salas isométricas de Knight Lore.",
     },
   },
   {
-    id: "godot", chapter: { en: "Godot", es: "Godot" }, seconds: 30,
+    id: "godot", chapter: { en: "Godot", es: "Godot" }, seconds: 34,
     narration: {
-      en: "Godot is free and open source, with an editor for 2D and 3D, its own language, GDScript, and export to the web. Sierra Roja and Nocturne of Ashes run on it. In the browser it uses the Compatibility renderer, so no real-time global illumination, and C# does not export to the web. For anything bigger than an arcade game, it's the default.",
-      es: "Godot es libre y de código abierto, con un editor para 2D y 3D, su propio lenguaje, GDScript, y exportación a la web. Sierra Roja y Nocturne of Ashes funcionan con él. En el navegador usa el renderizador Compatibility, así que no hay iluminación global en tiempo real, y C# no se exporta a la web. Para cualquier cosa mayor que un arcade, es la opción por defecto.",
+      en: "Godot is free and open source, with an editor for 2D and 3D, its own language, GDScript, and export to the web. Think 2D platformers, roguelikes, top-down RPGs and mid-sized 3D. Sierra Roja and Nocturne of Ashes run on it. In the browser it uses the Compatibility renderer, so no real-time global illumination, and C# does not export to the web. For anything bigger than an arcade game, it's the default.",
+      es: "Godot es libre y de código abierto, con un editor para 2D y 3D, su propio lenguaje, GDScript, y exportación a la web. Piensa en plataformas 2D, roguelikes, RPG con vista cenital y 3D de tamaño medio. Sierra Roja y Nocturne of Ashes funcionan con él. En el navegador usa el renderizador Compatibility, así que no hay iluminación global en tiempo real, y C# no se exporta a la web. Para cualquier cosa mayor que un arcade, es la opción por defecto.",
     },
   },
   {
-    id: "unity", chapter: { en: "Unity", es: "Unity" }, seconds: 27,
+    id: "unity", chapter: { en: "Unity", es: "Unity" }, seconds: 31,
     narration: {
-      en: "Unity is the workhorse of mobile and indie games: C#, a huge asset store, and builds for every phone and console. The Personal plan is free below two hundred thousand dollars a year in revenue and funding. Its web builds are heavy. Choose it for a commercial mobile or console game.",
-      es: "Unity es el caballo de batalla de los juegos para móvil e independientes: C#, una tienda de recursos enorme y compilaciones para cualquier móvil y consola. El plan Personal es gratis por debajo de doscientos mil dólares al año de ingresos y financiación. Sus versiones web pesan mucho. Elígelo para un juego comercial de móvil o de consola.",
+      en: "Unity is the workhorse of mobile and indie games: C#, a huge asset store, and builds for every phone and console. Think mobile games, 2D and 3D indies, and virtual reality. The Personal plan is free below two hundred thousand dollars a year in revenue and funding. Its web builds are heavy. Choose it for a commercial mobile or console game.",
+      es: "Unity es el caballo de batalla de los juegos para móvil e independientes: C#, una tienda de recursos enorme y compilaciones para cualquier móvil y consola. Piensa en juegos de móvil, indies 2D y 3D, y realidad virtual. El plan Personal es gratis por debajo de doscientos mil dólares al año de ingresos y financiación. Sus versiones web pesan mucho. Elígelo para un juego comercial de móvil o de consola.",
     },
   },
   {
-    id: "unreal", chapter: { en: "Unreal", es: "Unreal" }, seconds: 25,
+    id: "unreal", chapter: { en: "Unreal", es: "Unreal" }, seconds: 28,
     narration: {
-      en: "Unreal has the highest visual ceiling: real-time lighting, photoreal worlds, C++ and Blueprints. It is free until a game earns a million dollars, then the royalty is five percent. But it has no browser export. Choose it for a realistic 3D game on PC or console.",
-      es: "Unreal tiene el techo visual más alto: iluminación en tiempo real, mundos fotorrealistas, C++ y Blueprints. Es gratis hasta que un juego ingresa un millón de dólares; a partir de ahí, la regalía es del cinco por ciento. Pero no exporta al navegador. Elígelo para un juego 3D realista en PC o consola.",
+      en: "Unreal has the highest visual ceiling: real-time lighting, photoreal worlds, C++ and Blueprints. Think shooters, open worlds and cinematic action. It is free until a game earns a million dollars, then the royalty is five percent. But it has no browser export. Choose it for a realistic 3D game on PC or console.",
+      es: "Unreal tiene el techo visual más alto: iluminación en tiempo real, mundos fotorrealistas, C++ y Blueprints. Piensa en shooters, mundos abiertos y acción cinematográfica. Es gratis hasta que un juego ingresa un millón de dólares; a partir de ahí, la regalía es del cinco por ciento. Pero no exporta al navegador. Elígelo para un juego 3D realista en PC o consola.",
     },
   },
   {
