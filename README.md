@@ -21,6 +21,7 @@ have an `EN | ES` switch; the first language comes from `?lang=`, else the saved
 | [`vo2max/`](vo2max/) | Healthspan, *Why VO₂ max declines with age*, plus an interval-training plan (2026) | `/vo2max/` |
 | [`opium-wars/`](opium-wars/) | The Opium Wars, *Tea, silver and gunboats* (China, 1839–1860) | `/opium-wars/` |
 | [`abduction/`](abduction/) | *The Human Sanctuary*: abduction, uncertainty and AI, after ideas by Javier G. Recuenco (2026) | `/abduction/` |
+| [`gamedev/`](gamedev/) | *Engines and tools*: which game engine and which asset tool, and when (2026) | `/gamedev/` |
 
 ## Deploying
 

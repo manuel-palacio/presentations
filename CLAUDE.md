@@ -1,6 +1,6 @@
 # Working in this repo
 
-Animated presentations made with Remotion, one per folder (`sorolla/`, `velazquez/`, `kundera/`), all served by
+Animated presentations made with Remotion, one per folder (`sorolla/`, `velazquez/`, `kundera/`, `gamedev/` and others), all served by
 one Fly.io app, `palace-presentations` (https://palace-presentations.fly.dev/): a home page at `/`
 (`home/index.html`) and each presentation at `/<folder>/`. README.md explains building, deploying and adding one.
 

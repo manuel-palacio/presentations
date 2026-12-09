@@ -28,6 +28,10 @@
     "abduction": {
       "en": { "title": "The Human Sanctuary · Javier G. Recuenco", "description": "An animated presentation on abduction, deciding with incomplete data, uncertainty and education in the age of AI, after ideas by Javier G. Recuenco." },
       "es": { "title": "El santuario humano · Javier G. Recuenco", "description": "Una presentación animada sobre la abducción, decidir con datos incompletos, la incertidumbre y la educación en la era de la IA, a partir de ideas de Javier G. Recuenco." }
+    },
+    "gamedev": {
+      "en": { "title": "Engines and tools · A guide to making games", "description": "An animated guide to game engines (Phaser, PixiJS, three.js, Godot, Unity, Unreal and more) and asset tools (Blender, Tripo, Magnific, pixelfx, ElevenLabs, ACE-Step and more): what each is for and when to use it." },
+      "es": { "title": "Motores y herramientas · Una guía para hacer juegos", "description": "Una guía animada de motores de juego (Phaser, PixiJS, three.js, Godot, Unity, Unreal y más) y herramientas de recursos (Blender, Tripo, Magnific, pixelfx, ElevenLabs, ACE-Step y más): para qué sirve cada uno y cuándo usarlo." }
     }
   }
 }
