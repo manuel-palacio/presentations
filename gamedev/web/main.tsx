@@ -62,7 +62,7 @@ const App: React.FC = () => {
       </nav>
       <section>
         <h2>{ui.sources}</h2>
-        <p className="credits-line">{ui.sourcesLead} {ui.experience} {ui.noVoice}</p>
+        <p className="credits-line">{ui.sourcesLead} {ui.noVoice}</p>
         <ul className="credits">
           {SOURCES.map((src) => (
             <li key={src.url}><a href={src.url} hrefLang="en" target="_blank" rel="noreferrer">{src.name}</a></li>

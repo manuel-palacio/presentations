@@ -1,6 +1,6 @@
 // Scene content and timing, shared by the Remotion composition and the web player page.
-// All narration and on-screen facts come from SOURCE.md (the presentation script): the owner's own games and the
-// official pages listed in SOURCES. There is no recorded voice: the narration is shown as subtitles, timed by word count.
+// All narration and on-screen facts come from SOURCE.md (the presentation script) and the official
+// pages listed in SOURCES. There is no recorded voice: the narration is shown as subtitles, timed by word count.
 // Every text exists in English and Spanish (here: narration, chapters, dividers, page texts; the words drawn
 // inside the scenes are in text.ts). Timing is shared, so both languages keep the same chapters and music.
 
@@ -73,12 +73,12 @@ export const SOURCES: { name: string; url: string }[] = [
 /** Part I runs on the first track, part II on the second; they cross-fade at the part II divider. */
 export const MUSIC = [
   {
-    src: "audio/polka.m4a", title: "Pixel Peeker Polka (faster)", composer: "Kevin MacLeod (incompetech.com)", license: "CC BY 3.0",
-    page: "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Pixel_Peeker_Polka_-_faster.ogg",
+    src: "audio/inner-light.m4a", title: "Inner Light", composer: "Kevin MacLeod (incompetech.com)", license: "CC BY 3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Inner_Light.ogg",
   },
   {
-    src: "audio/journey.m4a", title: "Enchanted Journey", composer: "Kevin MacLeod (incompetech.com)", license: "CC BY 3.0",
-    page: "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Enchanted_Journey.ogg",
+    src: "audio/silver-blue-light.m4a", title: "Silver Blue Light", composer: "Kevin MacLeod (incompetech.com)", license: "CC BY 3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Silver_Blue_Light.ogg",
   },
 ];
 
@@ -87,7 +87,6 @@ const UI_EN = {
   chapters: "Chapters",
   sources: "Sources",
   sourcesLead: "Prices, licences and features from the official pages, checked in December 2026; they change, so check again before you pay.",
-  experience: "The examples are games made here: Brickstorm and Emmet (Phaser), Deflektor (PixiJS), Knight Lore (three.js), Sierra Roja and Nocturne of Ashes (Godot).",
   noVoice: "There is no voiceover: the narration runs as subtitles.",
   music: "Music",
   by: "by",
@@ -101,7 +100,6 @@ export const UI: L<typeof UI_EN> = {
     chapters: "Capítulos",
     sources: "Fuentes",
     sourcesLead: "Precios, licencias y funciones de las páginas oficiales, consultadas en diciembre de 2026; cambian, así que compruébalas de nuevo antes de pagar.",
-    experience: "Los ejemplos son juegos hechos aquí: Brickstorm y Emmet (Phaser), Deflektor (PixiJS), Knight Lore (three.js), Sierra Roja y Nocturne of Ashes (Godot).",
     noVoice: "No hay voz en off: la narración aparece como subtítulos.",
     music: "Música",
     by: "de",
@@ -136,31 +134,31 @@ export const SCENES: Scene[] = [
     },
   },
   {
-    id: "phaser", chapter: { en: "Phaser", es: "Phaser" }, seconds: 26,
+    id: "phaser", chapter: { en: "Phaser", es: "Phaser" }, seconds: 24,
     narration: {
-      en: "Phaser is a complete 2D game framework for the browser: scenes, sprites, physics, input, sound and tweens, written in TypeScript. Think arcade, puzzle, platform and casual games. Use it for arcade and mobile web games, like Brickstorm and Emmet. Don't use it for 3D.",
-      es: "Phaser es un framework completo de juegos 2D para el navegador: escenas, sprites, física, controles, sonido y animaciones, escrito en TypeScript. Piensa en arcades, puzles, plataformas y juegos casuales. Úsalo para juegos arcade y juegos web para móvil, como Brickstorm y Emmet. No lo uses para 3D.",
+      en: "Phaser is a complete 2D game framework for the browser: scenes, sprites, physics, input, sound and tweens, written in TypeScript. Think arcade, puzzle, platform and casual games. Use it for arcade and mobile web games. Don't use it for 3D.",
+      es: "Phaser es un framework completo de juegos 2D para el navegador: escenas, sprites, física, controles, sonido y animaciones, escrito en TypeScript. Piensa en arcades, puzles, plataformas y juegos casuales. Úsalo para juegos arcade y juegos web para móvil. No lo uses para 3D.",
     },
   },
   {
-    id: "pixi", chapter: { en: "PixiJS", es: "PixiJS" }, seconds: 26,
+    id: "pixi", chapter: { en: "PixiJS", es: "PixiJS" }, seconds: 25,
     narration: {
-      en: "PixiJS is only a renderer: very fast 2D drawing, with filters like bloom, and nothing else. Think puzzles, card games and lively interactive pages. Choose it when the game is mostly visual and its rules are simple, as in Deflektor. Physics, scenes and sound are up to you.",
-      es: "PixiJS es solo un renderizador: dibujo 2D muy rápido, con filtros como el bloom, y nada más. Piensa en puzles, juegos de cartas y páginas interactivas llenas de vida. Elígelo cuando el juego es sobre todo visual y sus reglas son sencillas, como en Deflektor. La física, las escenas y el sonido corren de tu cuenta.",
+      en: "PixiJS is only a renderer: very fast 2D drawing, with filters like bloom, and nothing else. Think puzzles, card games and lively interactive pages. Choose it when the game is mostly visual and its rules are simple. Physics, scenes and sound are up to you.",
+      es: "PixiJS es solo un renderizador: dibujo 2D muy rápido, con filtros como el bloom, y nada más. Piensa en puzles, juegos de cartas y páginas interactivas llenas de vida. Elígelo cuando el juego es sobre todo visual y sus reglas son sencillas. La física, las escenas y el sonido corren de tu cuenta.",
     },
   },
   {
-    id: "three", chapter: { en: "three.js", es: "three.js" }, seconds: 27,
+    id: "three", chapter: { en: "three.js", es: "three.js" }, seconds: 25,
     narration: {
-      en: "Three.js draws 3D in a web page with WebGL. Think 3D puzzles, driving toys, isometric adventures and web experiences. It is light and flexible, but it has no editor: scenes, animation and interface are code you write yourself. Good for a small or unusual 3D game, like Knight Lore's isometric rooms.",
-      es: "Three.js dibuja 3D en una página web con WebGL. Piensa en puzles 3D, juguetes de conducción, aventuras isométricas y experiencias web. Es ligero y flexible, pero no tiene editor: las escenas, la animación y la interfaz son código que escribes tú. Va bien para un juego 3D pequeño o poco habitual, como las salas isométricas de Knight Lore.",
+      en: "Three.js draws 3D in a web page with WebGL. Think 3D puzzles, driving toys, isometric adventures and web experiences. It is light and flexible, but it has no editor: scenes, animation and interface are code you write yourself. Good for a small or unusual 3D game.",
+      es: "Three.js dibuja 3D en una página web con WebGL. Piensa en puzles 3D, juguetes de conducción, aventuras isométricas y experiencias web. Es ligero y flexible, pero no tiene editor: las escenas, la animación y la interfaz son código que escribes tú. Va bien para un juego 3D pequeño o poco habitual.",
     },
   },
   {
-    id: "godot", chapter: { en: "Godot", es: "Godot" }, seconds: 34,
+    id: "godot", chapter: { en: "Godot", es: "Godot" }, seconds: 31,
     narration: {
-      en: "Godot is free and open source, with an editor for 2D and 3D, its own language, GDScript, and export to the web. Think 2D platformers, roguelikes, top-down RPGs and mid-sized 3D. Sierra Roja and Nocturne of Ashes run on it. In the browser it uses the Compatibility renderer, so no real-time global illumination, and C# does not export to the web. For anything bigger than an arcade game, it's the default.",
-      es: "Godot es libre y de código abierto, con un editor para 2D y 3D, su propio lenguaje, GDScript, y exportación a la web. Piensa en plataformas 2D, roguelikes, RPG con vista cenital y 3D de tamaño medio. Sierra Roja y Nocturne of Ashes funcionan con él. En el navegador usa el renderizador Compatibility, así que no hay iluminación global en tiempo real, y C# no se exporta a la web. Para cualquier cosa mayor que un arcade, es la opción por defecto.",
+      en: "Godot is free and open source, with an editor for 2D and 3D, its own language, GDScript, and export to the web. Think 2D platformers, roguelikes, top-down RPGs and mid-sized 3D. In the browser it uses the Compatibility renderer, so no real-time global illumination, and C# does not export to the web. For anything bigger than an arcade game, it's the default.",
+      es: "Godot es libre y de código abierto, con un editor para 2D y 3D, su propio lenguaje, GDScript, y exportación a la web. Piensa en plataformas 2D, roguelikes, RPG con vista cenital y 3D de tamaño medio. En el navegador usa el renderizador Compatibility, así que no hay iluminación global en tiempo real, y C# no se exporta a la web. Para cualquier cosa mayor que un arcade, es la opción por defecto.",
     },
   },
   {
@@ -201,8 +199,8 @@ export const SCENES: Scene[] = [
   {
     id: "blender", chapter: { en: "Blender", es: "Blender" }, seconds: 25,
     narration: {
-      en: "Blender is the hub of 3D: modelling, textures, rigging, animation and light baking, all free. It also runs headless with Python, so Nocturne's arches, vaults and characters are built by script. Everything 3D passes through it, even what other tools make.",
-      es: "Blender es el centro del 3D: modelado, texturas, rigging, animación y horneado de luz, todo gratis. Además funciona sin interfaz con Python, así que los arcos, las bóvedas y los personajes de Nocturne se construyen por script. Todo el 3D pasa por él, incluso lo que hacen otras herramientas.",
+      en: "Blender is the hub of 3D: modelling, textures, rigging, animation and light baking, all free. It also runs headless with Python, so whole kits of models can be built by script. Everything 3D passes through it, even what other tools make.",
+      es: "Blender es el centro del 3D: modelado, texturas, rigging, animación y horneado de luz, todo gratis. Además funciona sin interfaz con Python, así que se pueden construir kits enteros de modelos por script. Todo el 3D pasa por él, incluso lo que hacen otras herramientas.",
     },
   },
   {
@@ -220,24 +218,24 @@ export const SCENES: Scene[] = [
     },
   },
   {
-    id: "pixelfx", chapter: { en: "pixelfx", es: "pixelfx" }, seconds: 24,
+    id: "pixelfx", chapter: { en: "pixelfx", es: "pixelfx" }, seconds: 23,
     narration: {
-      en: "Pixelfx is a library of two hundred and forty-four code-driven pixel-art effects: fire, explosions, magic, weather and pickups. Free, under the MIT licence. In a browser game, draw them into a small canvas scaled up sharply, as in Emmet. For Godot, export sprite sheets.",
-      es: "Pixelfx es una librería de doscientos cuarenta y cuatro efectos de pixel art hechos con código: fuego, explosiones, magia, clima y objetos que se recogen. Gratis, con licencia MIT. En un juego de navegador, dibújalos en un lienzo pequeño ampliado sin suavizar, como en Emmet. Para Godot, exporta hojas de sprites.",
+      en: "Pixelfx is a library of two hundred and forty-four code-driven pixel-art effects: fire, explosions, magic, weather and pickups. Free, under the MIT licence. In a browser game, draw them into a small canvas scaled up sharply. For Godot, export sprite sheets.",
+      es: "Pixelfx es una librería de doscientos cuarenta y cuatro efectos de pixel art hechos con código: fuego, explosiones, magia, clima y objetos que se recogen. Gratis, con licencia MIT. En un juego de navegador, dibújalos en un lienzo pequeño ampliado sin suavizar. Para Godot, exporta hojas de sprites.",
     },
   },
   {
-    id: "elevenlabs", chapter: { en: "ElevenLabs", es: "ElevenLabs" }, seconds: 23,
+    id: "elevenlabs", chapter: { en: "ElevenLabs", es: "ElevenLabs" }, seconds: 22,
     narration: {
-      en: "ElevenLabs generates sound effects and voices from a text prompt. Start with free CC0 recordings, from Kenney or Freesound, and use ElevenLabs where no recording fits: that is the plan for Nocturne. Commercial use needs a paid plan. Keep the prompt in the credits.",
-      es: "ElevenLabs genera efectos de sonido y voces a partir de un texto. Empieza por grabaciones CC0 gratuitas, de Kenney o Freesound, y usa ElevenLabs donde ninguna grabación encaje: es el plan para Nocturne. El uso comercial requiere un plan de pago. Guarda el texto en los créditos.",
+      en: "ElevenLabs generates sound effects and voices from a text prompt. Start with free CC0 recordings, from Kenney or Freesound, and use ElevenLabs where no recording fits. Commercial use needs a paid plan. Keep the prompt in the credits.",
+      es: "ElevenLabs genera efectos de sonido y voces a partir de un texto. Empieza por grabaciones CC0 gratuitas, de Kenney o Freesound, y usa ElevenLabs donde ninguna grabación encaje. El uso comercial requiere un plan de pago. Guarda el texto en los créditos.",
     },
   },
   {
-    id: "acestep", chapter: { en: "ACE-Step", es: "ACE-Step" }, seconds: 26,
+    id: "acestep", chapter: { en: "ACE-Step", es: "ACE-Step" }, seconds: 23,
     narration: {
-      en: "ACE-Step makes music on your own computer, for free: a theme, a level loop, a victory sting, in a named style, tempo and key. About two and a half minutes for a sixty-second take. Make two or three takes and choose by ear. It's for music, not for sound effects or speech.",
-      es: "ACE-Step hace música en tu propio ordenador, gratis: un tema, un bucle de nivel, una ráfaga de victoria, con un estilo, un tempo y una tonalidad concretos. Unos dos minutos y medio por cada toma de sesenta segundos. Haz dos o tres tomas y elige de oído. Es para música, no para efectos de sonido ni voces.",
+      en: "ACE-Step makes music on your own computer, for free: a theme, a level loop, a victory sting, in a named style, tempo and key. Make two or three takes and choose by ear. It's for music, not for sound effects or speech.",
+      es: "ACE-Step hace música en tu propio ordenador, gratis: un tema, un bucle de nivel, una ráfaga de victoria, con un estilo, un tempo y una tonalidad concretos. Haz dos o tres tomas y elige de oído. Es para música, no para efectos de sonido ni voces.",
     },
   },
   {

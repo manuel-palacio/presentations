@@ -52,8 +52,8 @@ const OUTRO = STARTS[SCENES.findIndex((s) => s.id === "outro")];
 const XFADE = 2 * FPS;
 
 /** Part I on the first track, part II on the second: they cross-fade over the part II divider; the end fades out. */
-const firstVolume = (frame: number) => interpolate(frame, [0, FPS, PART2 - 10, PART2 - 10 + XFADE], [0, 0.34, 0.34, 0], clamp);
-const secondVolume = (frame: number) => interpolate(frame, [0, XFADE, OUTRO - PART2, TOTAL_FRAMES - PART2], [0, 0.42, 0.42, 0], clamp);
+const firstVolume = (frame: number) => interpolate(frame, [0, FPS, PART2 - 10, PART2 - 10 + XFADE], [0, 0.36, 0.36, 0], clamp);
+const secondVolume = (frame: number) => interpolate(frame, [0, XFADE, OUTRO - PART2, TOTAL_FRAMES - PART2], [0, 0.7, 0.7, 0], clamp);
 
 const Divider: React.FC<{ scene: Scene }> = ({ scene }) => {
   const t = useText();

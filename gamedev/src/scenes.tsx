@@ -491,7 +491,6 @@ const ProfileScene: React.FC<{ id: ProfileKey; emblem: (f: number, c: string) =>
                 <span style={{ fontFamily: pixel, fontSize: 19, color: c, textTransform: "uppercase", flex: "none" }}>{text.goodFor}</span>
                 <span style={T({ fontSize: 29, fontWeight: 600, lineHeight: 1.25 })}>{p.good.text}</span>
               </div>
-              {p.good.examples ? <div style={T({ fontSize: 23, color: C.dim, marginTop: 6, fontStyle: "italic" })}>{text.eg} {p.good.examples}</div> : null}
             </div>
           );
         })() : null}

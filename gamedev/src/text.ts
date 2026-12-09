@@ -8,15 +8,14 @@ export type Row = { kind: "use" | "skip" | "how"; text: string; cue: string };
 /** An engine or tool: name, facts as chips, the rows, and where it was used here. */
 export type Profile = {
   eyebrow: string; name: string; line: string; chips: string[]; rows: Row[]; games?: { label: string; text: string; cue: string };
-  /** The kinds of game it suits, and well-known games made with it (only where that is documented). */
-  good?: { text: string; examples?: string; cue: string };
+  /** The kinds of game it suits. */
+  good?: { text: string; cue: string };
 };
 
 const EN = {
   part: "Part",
   usedIn: "Used in",
   goodFor: "Good for",
-  eg: "e.g.",
   intro: { title: "Engines and tools", subtitle: "Which engine, which tool, and when" },
   questions: {
     eyebrow: "Before choosing", title: "Three questions",
@@ -35,12 +34,11 @@ const EN = {
   },
   phaser: {
     eyebrow: "2D · browser", name: "Phaser", line: "A complete 2D game framework", chips: ["2D", "Web", "MIT · free", "TypeScript"],
-    good: { text: "Arcade, puzzle, platform and casual games", examples: "Vampire Survivors (first versions)", cue: "Think arcade" },
+    good: { text: "Arcade, puzzle, platform and casual games", cue: "Think arcade" },
     rows: [
       { kind: "use", text: "Arcade and mobile web games", cue: "Use it for" },
       { kind: "skip", text: "Anything in 3D", cue: "Don't use" },
     ],
-    games: { label: "Used in", text: "Brickstorm · Emmet", cue: "Brickstorm" },
   } as Profile,
   pixi: {
     eyebrow: "2D · browser", name: "PixiJS", line: "Only a renderer, and a very fast one", chips: ["2D", "Web", "MIT · free", "TypeScript"],
@@ -49,7 +47,6 @@ const EN = {
       { kind: "use", text: "Visual games with simple rules", cue: "Choose it when" },
       { kind: "skip", text: "Physics, scenes and sound: yours to build", cue: "Physics, scenes" },
     ],
-    games: { label: "Used in", text: "Deflektor", cue: "Deflektor" },
   } as Profile,
   three: {
     eyebrow: "3D · browser", name: "three.js", line: "3D in a web page, with WebGL", chips: ["3D", "Web", "MIT · free", "JavaScript"],
@@ -58,21 +55,19 @@ const EN = {
       { kind: "skip", text: "No editor: scenes, animation and UI in code", cue: "no editor" },
       { kind: "use", text: "Small or unusual 3D games", cue: "Good for" },
     ],
-    games: { label: "Used in", text: "Knight Lore", cue: "Knight Lore's" },
   } as Profile,
   godot: {
     eyebrow: "2D + 3D · web and native", name: "Godot", line: "Free, open source, with an editor", chips: ["2D + 3D", "Web · native", "MIT · free", "GDScript"],
-    good: { text: "2D platformers, roguelikes, top-down RPGs, mid-sized 3D", examples: "Brotato · Dome Keeper · Cassette Beasts", cue: "Think 2D" },
+    good: { text: "2D platformers, roguelikes, top-down RPGs, mid-sized 3D", cue: "Think 2D" },
     rows: [
       { kind: "skip", text: "Web: Compatibility renderer, no real-time GI", cue: "Compatibility renderer" },
       { kind: "skip", text: "C# does not export to the web", cue: "C# does not" },
       { kind: "use", text: "The default for anything bigger than an arcade", cue: "For anything bigger" },
     ],
-    games: { label: "Used in", text: "Sierra Roja · Nocturne of Ashes", cue: "Sierra Roja" },
   } as Profile,
   unity: {
     eyebrow: "2D + 3D · native", name: "Unity", line: "The workhorse of mobile and indie", chips: ["2D + 3D", "Phones · consoles", "Free < $200k / year", "C#"],
-    good: { text: "Mobile, 2D and 3D indies, virtual reality", examples: "Hollow Knight · Cuphead · Among Us", cue: "Think mobile" },
+    good: { text: "Mobile, 2D and 3D indies, virtual reality", cue: "Think mobile" },
     rows: [
       { kind: "how", text: "A huge asset store", cue: "a huge asset" },
       { kind: "skip", text: "Heavy web builds", cue: "web builds" },
@@ -81,7 +76,7 @@ const EN = {
   } as Profile,
   unreal: {
     eyebrow: "3D · native", name: "Unreal", line: "The highest visual ceiling", chips: ["3D", "PC · consoles", "5 % over $1M", "C++ · Blueprints"],
-    good: { text: "Shooters, open worlds, cinematic action", examples: "Fortnite · Black Myth: Wukong", cue: "Think shooters" },
+    good: { text: "Shooters, open worlds, cinematic action", cue: "Think shooters" },
     rows: [
       { kind: "how", text: "Real-time lighting, photoreal worlds", cue: "real-time lighting" },
       { kind: "skip", text: "No browser export", cue: "no browser export" },
@@ -91,7 +86,7 @@ const EN = {
   moreengines: {
     eyebrow: "Also worth knowing", title: "Six more engines",
     cards: [
-      { name: "GameMaker", tag: "2D · desktop, mobile, console", line: "Polished 2D; free non-commercial, one payment to sell", cue: "GameMaker", good: "Good for 2D pixel indies, platformers · e.g. Undertale, Pizza Tower" },
+      { name: "GameMaker", tag: "2D · desktop, mobile, console", line: "Polished 2D; free non-commercial, one payment to sell", cue: "GameMaker", good: "Good for 2D pixel indies, platformers" },
       { name: "Defold", tag: "2D · web and mobile", line: "Free, Lua, tiny builds", cue: "Defold", good: "Good for casual mobile and web games" },
       { name: "Construct", tag: "2D · editor in the browser", line: "Games without code, on a subscription", cue: "Construct", good: "Good for game jams, hyper-casual, teaching" },
       { name: "Babylon.js", tag: "3D · web", line: "Physics, inspector and tools built in", cue: "Babylon.js", good: "Good for 3D web games, product viewers" },
@@ -136,7 +131,6 @@ const EN = {
       { kind: "how", text: "Headless with Python: kits built by script", cue: "headless with Python" },
       { kind: "how", text: "Everything 3D passes through it", cue: "Everything 3D" },
     ],
-    games: { label: "Used in", text: "Nocturne of Ashes · Sierra Roja", cue: "Nocturne's" },
   } as Profile,
   tripo: {
     eyebrow: "Shape · motion · AI", name: "Tripo", line: "Text or image to a 3D model", chips: ["3D", "Cloud", "Paid for commercial use", "Auto-rig"],
@@ -161,7 +155,6 @@ const EN = {
       { kind: "how", text: "Browser: a small canvas, scaled up sharp", cue: "In a browser game" },
       { kind: "how", text: "Godot: export sprite sheets", cue: "For Godot" },
     ],
-    games: { label: "Used in", text: "Emmet", cue: "as in Emmet" },
   } as Profile,
   elevenlabs: {
     eyebrow: "Sound · AI", name: "ElevenLabs", line: "Sound effects and voices from a prompt", chips: ["Audio", "Cloud", "Paid for commercial use", "Voices too"],
@@ -170,16 +163,14 @@ const EN = {
       { kind: "use", text: "Where no recording fits", cue: "where no recording" },
       { kind: "how", text: "Keep the prompt in the credits", cue: "Keep the prompt" },
     ],
-    games: { label: "Planned in", text: "Nocturne of Ashes", cue: "the plan for Nocturne" },
   } as Profile,
   acestep: {
-    eyebrow: "Music · AI", name: "ACE-Step", line: "Music on your own computer", chips: ["Music", "Local", "MIT · free", "≈ 2.5 min / 60 s take"],
+    eyebrow: "Music · AI", name: "ACE-Step", line: "Music on your own computer", chips: ["Music", "Local", "MIT · free", "Runs offline"],
     rows: [
       { kind: "use", text: "Themes, level loops, victory stings", cue: "a theme" },
       { kind: "how", text: "Two or three takes, chosen by ear", cue: "Make two or three" },
       { kind: "skip", text: "Not for sound effects or speech", cue: "not for sound" },
     ],
-    games: { label: "Used in", text: "Emmet", cue: "choose by ear" },
   } as Profile,
   recipes: {
     eyebrow: "Putting it together", title: "Three recipes",
@@ -203,7 +194,6 @@ const ES: typeof EN = {
   part: "Parte",
   usedIn: "Usado en",
   goodFor: "Ideal para",
-  eg: "p. ej.",
   intro: { title: "Motores y herramientas", subtitle: "Qué motor, qué herramienta y cuándo" },
   questions: {
     eyebrow: "Antes de elegir", title: "Tres preguntas",
@@ -222,12 +212,11 @@ const ES: typeof EN = {
   },
   phaser: {
     eyebrow: "2D · navegador", name: "Phaser", line: "Un framework completo de juegos 2D", chips: ["2D", "Web", "MIT · gratis", "TypeScript"],
-    good: { text: "Arcades, puzles, plataformas y juegos casuales", examples: "Vampire Survivors (primeras versiones)", cue: "Piensa en arcades" },
+    good: { text: "Arcades, puzles, plataformas y juegos casuales", cue: "Piensa en arcades" },
     rows: [
       { kind: "use", text: "Arcades y juegos web para móvil", cue: "Úsalo para" },
       { kind: "skip", text: "Cualquier cosa en 3D", cue: "No lo uses" },
     ],
-    games: { label: "Usado en", text: "Brickstorm · Emmet", cue: "Brickstorm" },
   },
   pixi: {
     eyebrow: "2D · navegador", name: "PixiJS", line: "Solo un renderizador, y muy rápido", chips: ["2D", "Web", "MIT · gratis", "TypeScript"],
@@ -236,7 +225,6 @@ const ES: typeof EN = {
       { kind: "use", text: "Juegos visuales de reglas sencillas", cue: "Elígelo cuando" },
       { kind: "skip", text: "Física, escenas y sonido: te tocan a ti", cue: "La física" },
     ],
-    games: { label: "Usado en", text: "Deflektor", cue: "Deflektor" },
   },
   three: {
     eyebrow: "3D · navegador", name: "three.js", line: "3D en una página web, con WebGL", chips: ["3D", "Web", "MIT · gratis", "JavaScript"],
@@ -245,21 +233,19 @@ const ES: typeof EN = {
       { kind: "skip", text: "Sin editor: escenas, animación e interfaz en código", cue: "no tiene editor" },
       { kind: "use", text: "Juegos 3D pequeños o poco habituales", cue: "Va bien" },
     ],
-    games: { label: "Usado en", text: "Knight Lore", cue: "Knight Lore" },
   },
   godot: {
     eyebrow: "2D + 3D · web y nativo", name: "Godot", line: "Libre, de código abierto, con editor", chips: ["2D + 3D", "Web · nativo", "MIT · gratis", "GDScript"],
-    good: { text: "Plataformas 2D, roguelikes, RPG cenitales, 3D de tamaño medio", examples: "Brotato · Dome Keeper · Cassette Beasts", cue: "Piensa en plataformas" },
+    good: { text: "Plataformas 2D, roguelikes, RPG cenitales, 3D de tamaño medio", cue: "Piensa en plataformas" },
     rows: [
       { kind: "skip", text: "Web: renderizador Compatibility, sin GI en tiempo real", cue: "renderizador Compatibility" },
       { kind: "skip", text: "C# no se exporta a la web", cue: "C# no se" },
       { kind: "use", text: "Lo normal para cualquier cosa mayor que un arcade", cue: "Para cualquier cosa" },
     ],
-    games: { label: "Usado en", text: "Sierra Roja · Nocturne of Ashes", cue: "Sierra Roja" },
   },
   unity: {
     eyebrow: "2D + 3D · nativo", name: "Unity", line: "El caballo de batalla del móvil y el indie", chips: ["2D + 3D", "Móviles · consolas", "Gratis < 200 000 $ / año", "C#"],
-    good: { text: "Móvil, indies 2D y 3D, realidad virtual", examples: "Hollow Knight · Cuphead · Among Us", cue: "Piensa en juegos de móvil" },
+    good: { text: "Móvil, indies 2D y 3D, realidad virtual", cue: "Piensa en juegos de móvil" },
     rows: [
       { kind: "how", text: "Una tienda de recursos enorme", cue: "una tienda de recursos" },
       { kind: "skip", text: "Versiones web pesadas", cue: "versiones web" },
@@ -268,7 +254,7 @@ const ES: typeof EN = {
   },
   unreal: {
     eyebrow: "3D · nativo", name: "Unreal", line: "El techo visual más alto", chips: ["3D", "PC · consolas", "5 % a partir de 1 M$", "C++ · Blueprints"],
-    good: { text: "Shooters, mundos abiertos, acción cinematográfica", examples: "Fortnite · Black Myth: Wukong", cue: "Piensa en shooters" },
+    good: { text: "Shooters, mundos abiertos, acción cinematográfica", cue: "Piensa en shooters" },
     rows: [
       { kind: "how", text: "Iluminación en tiempo real, mundos fotorrealistas", cue: "iluminación en tiempo real" },
       { kind: "skip", text: "No exporta al navegador", cue: "no exporta" },
@@ -278,7 +264,7 @@ const ES: typeof EN = {
   moreengines: {
     eyebrow: "También conviene conocer", title: "Seis motores más",
     cards: [
-      { name: "GameMaker", tag: "2D · escritorio, móvil, consola", line: "2D pulido; gratis sin fines comerciales, un pago para vender", cue: "GameMaker", good: "Para indies 2D pixel art, plataformas · p. ej. Undertale, Pizza Tower" },
+      { name: "GameMaker", tag: "2D · escritorio, móvil, consola", line: "2D pulido; gratis sin fines comerciales, un pago para vender", cue: "GameMaker", good: "Para indies 2D pixel art, plataformas" },
       { name: "Defold", tag: "2D · web y móvil", line: "Gratis, Lua, compilaciones diminutas", cue: "Defold", good: "Para juegos casuales de móvil y web" },
       { name: "Construct", tag: "2D · editor en el navegador", line: "Juegos sin programar, por suscripción", cue: "Construct", good: "Para game jams, hipercasuales, enseñanza" },
       { name: "Babylon.js", tag: "3D · web", line: "Física, inspector y herramientas incluidas", cue: "Babylon.js", good: "Para juegos 3D web, visores de productos" },
@@ -323,7 +309,6 @@ const ES: typeof EN = {
       { kind: "how", text: "Sin interfaz con Python: kits por script", cue: "sin interfaz con Python" },
       { kind: "how", text: "Todo el 3D pasa por él", cue: "Todo el 3D" },
     ],
-    games: { label: "Usado en", text: "Nocturne of Ashes · Sierra Roja", cue: "Nocturne se" },
   },
   tripo: {
     eyebrow: "Forma · movimiento · IA", name: "Tripo", line: "De texto o imagen a un modelo 3D", chips: ["3D", "En la nube", "De pago para uso comercial", "Esqueleto automático"],
@@ -348,7 +333,6 @@ const ES: typeof EN = {
       { kind: "how", text: "Navegador: lienzo pequeño, ampliado sin suavizar", cue: "En un juego de navegador" },
       { kind: "how", text: "Godot: exporta hojas de sprites", cue: "Para Godot" },
     ],
-    games: { label: "Usado en", text: "Emmet", cue: "como en Emmet" },
   },
   elevenlabs: {
     eyebrow: "Sonido · IA", name: "ElevenLabs", line: "Efectos de sonido y voces a partir de un texto", chips: ["Audio", "En la nube", "De pago para uso comercial", "También voces"],
@@ -357,16 +341,14 @@ const ES: typeof EN = {
       { kind: "use", text: "Donde ninguna grabación encaje", cue: "donde ninguna grabación" },
       { kind: "how", text: "Guarda el texto en los créditos", cue: "Guarda el texto" },
     ],
-    games: { label: "Previsto en", text: "Nocturne of Ashes", cue: "el plan para Nocturne" },
   },
   acestep: {
-    eyebrow: "Música · IA", name: "ACE-Step", line: "Música en tu propio ordenador", chips: ["Música", "Local", "MIT · gratis", "≈ 2,5 min por toma de 60 s"],
+    eyebrow: "Música · IA", name: "ACE-Step", line: "Música en tu propio ordenador", chips: ["Música", "Local", "MIT · gratis", "Sin conexión"],
     rows: [
       { kind: "use", text: "Temas, bucles de nivel, ráfagas de victoria", cue: "un tema" },
       { kind: "how", text: "Dos o tres tomas, elegidas de oído", cue: "Haz dos o tres" },
       { kind: "skip", text: "No para efectos de sonido ni voces", cue: "no para efectos" },
     ],
-    games: { label: "Usado en", text: "Emmet", cue: "elige de oído" },
   },
   recipes: {
     eyebrow: "Todo junto", title: "Tres recetas",
