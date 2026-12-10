@@ -70,12 +70,13 @@ export const SOURCES: { name: string; url: string }[] = [
   { name: "Suno", url: "https://suno.com/" },
 ];
 
-/** Made for this presentation with ACE-Step 1.5 (local, MIT licence): an ambient piano take, looped seamlessly. */
+/** Nine Inch Nails, "Me, I'm Not" (from The Slip, released under CC BY-NC-SA 3.0), the instrumental from the band's
+ *  remix site, looped seamlessly (its end cross-faded into its start). Share-alike: the video carries the same licence. */
 export const MUSIC = [
   {
-    src: "audio/ambient.m4a", title: { en: "Ambient piano", es: "Piano ambiental" },
-    composer: { en: "made for this presentation with ACE-Step 1.5", es: "hecha para esta presentación con ACE-Step 1.5" },
-    page: "https://github.com/ACE-Music/ACE-Step-1.5",
+    src: "audio/me-im-not.m4a", title: { en: "“Me, I'm Not” (instrumental)", es: "«Me, I'm Not» (instrumental)" },
+    composer: { en: "Nine Inch Nails", es: "Nine Inch Nails" }, license: "CC BY-NC-SA 3.0",
+    page: "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
   },
 ];
 
@@ -85,6 +86,7 @@ const UI_EN = {
   sources: "Sources",
   sourcesLead: "Prices, licences and features from the official pages, checked in December 2026; they change, so check again before you pay.",
   noVoice: "There is no voiceover: the narration runs as subtitles.",
+  shareAlike: "Because of its music, this video is shared under the same licence, CC BY-NC-SA 3.0: share it freely with credit, not for commercial use.",
   music: "Music",
   footer: "Made with Remotion. Every diagram and illustration is drawn in code; no product logos are used.",
 };
@@ -96,6 +98,7 @@ export const UI: L<typeof UI_EN> = {
     sources: "Fuentes",
     sourcesLead: "Precios, licencias y funciones de las páginas oficiales, consultadas en diciembre de 2026; cambian, así que compruébalas de nuevo antes de pagar.",
     noVoice: "No hay voz en off: la narración aparece como subtítulos.",
+    shareAlike: "Por su música, este vídeo se comparte con la misma licencia, CC BY-NC-SA 3.0: compártelo libremente citando la fuente, sin fines comerciales.",
     music: "Música",
     footer: "Hecho con Remotion. Todos los diagramas e ilustraciones están dibujados en código; no se usan logotipos de productos.",
   },

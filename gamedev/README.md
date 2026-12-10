@@ -17,9 +17,10 @@ Live at https://palace-presentations.fly.dev/gamedev/
   scanline, pixel bursts, a waveform, three music takes), all drawn in code; no product logos
 - `src/ui.tsx`: palette, fonts (Space Grotesk, Inter, JetBrains Mono, Silkscreen), subtitles, dividers, backdrop
 - `web/`: the page with the Remotion Player, chapter buttons, sources and the EN | ES switch
-- `public/audio/ambient.m4a`: the music, made for this presentation with ACE-Step 1.5 (run locally, MIT licence):
-  a slow ambient piano take, chosen by ear from six, cut before its fade-out and cross-faded end-into-start (6 s) so it
-  loops seamlessly under the whole video, normalised to -18 LUFS
+- `public/audio/me-im-not.m4a`: the music, Nine Inch Nails, "Me, I'm Not" (instrumental, from the band's remix site;
+  the song is on *The Slip*, released under CC BY-NC-SA 3.0), chosen by Manu. Cut before its closing silence,
+  cross-faded end-into-start (6 s) so it loops under the whole video, normalised to -18 LUFS. Share-alike: the page
+  credits it and marks the video as CC BY-NC-SA 3.0 too; keep it that way (non-commercial, credited) while it is used
 
 Prices and licences come from the official pages in December 2026 (listed in `SOURCES`); check them again when
 editing.

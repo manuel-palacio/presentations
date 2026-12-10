@@ -50,8 +50,8 @@ const STARTS = sceneStarts();
 const PART2 = STARTS[SCENES.findIndex((s) => s.id === "pipeline")];
 const OUTRO = STARTS[SCENES.findIndex((s) => s.id === "outro")];
 
-/** One looping ambient track under everything: it fades in over the first seconds and out over the credits. */
-const musicVolume = (frame: number) => interpolate(frame, [0, 2 * FPS, OUTRO, TOTAL_FRAMES], [0, 0.5, 0.5, 0], clamp);
+/** One looping track under everything: it fades in over the first seconds and out over the credits. */
+const musicVolume = (frame: number) => interpolate(frame, [0, 2 * FPS, OUTRO, TOTAL_FRAMES], [0, 0.42, 0.42, 0], clamp);
 
 const Divider: React.FC<{ scene: Scene }> = ({ scene }) => {
   const t = useText();

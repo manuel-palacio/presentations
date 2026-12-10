@@ -4,7 +4,7 @@ Presentation source (Remotion). Written for this repo in December 2026 from the 
 
 **Tagline:** A field guide to making games: which engine, which tool, and when / Una guía de campo para hacer juegos: qué motor, qué herramienta y cuándo
 
-Format: 1920×1080, 30 fps, no voice (subtitles), two parts. Music: an ambient piano piece made for this presentation with ACE-Step 1.5 (prompt: quiet ambient piano, a few soft phrases repeating at different intervals, long echoes, a low synth drone; no drums), looped under the whole video.
+Format: 1920×1080, 30 fps, no voice (subtitles), two parts. Music: Nine Inch Nails, “Me, I'm Not” (instrumental), CC BY-NC-SA 3.0, looped under the whole video; the video is shared under the same licence.
 
 ### 1. Title (0:00, 11 s)
 
